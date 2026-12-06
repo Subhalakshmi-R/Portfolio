@@ -19,9 +19,9 @@ subha-portfolio/
 ├── assets/
 │   ├── css/
 │   └── js/
-├── netlify/
-│   └── functions/tyla.mjs
-├── netlify.toml
+├── api/
+│   └── tyla.mjs
+├── vercel.json
 ├── AI_SETUP.md
 └── tools/
     ├── export-rag-content.cjs
@@ -30,7 +30,7 @@ subha-portfolio/
 
 ## Editing rule
 
-For routine content updates, edit `EDIT_HERE/portfolio-data.js`, the approved FAQ in `EDIT_HERE/rag/faq.md`, and media under `EDIT_HERE/media/`. Application behavior lives under `assets/`, `netlify/`, and `tools/`.
+For routine content updates, edit `EDIT_HERE/portfolio-data.js`, the approved FAQ in `EDIT_HERE/rag/faq.md`, and media under `EDIT_HERE/media/`. Application behavior lives under `assets/`, `api/`, and `tools/`.
 
 `portfolio-data.js` controls the profile, experience, education, projects, leadership, skills, certifications, awards, personal content, contact links, Tyla settings, and display limits.
 
@@ -44,11 +44,11 @@ For routine content updates, edit `EDIT_HERE/portfolio-data.js`, the approved FA
 
 ## Tyla assistant
 
-Tyla uses `/api/tyla`, backed by `netlify/functions/tyla.mjs`. The API key remains in a server-side environment variable. The function retrieves at most six relevant knowledge chunks, calls Gemini with structured output, and maps source IDs to approved portfolio links. A simple question about the case study currently being viewed is narrowed to that project alone.
+Tyla uses `/api/tyla`, backed by the Vercel function `api/tyla.mjs`. The API key remains in a server-side environment variable. The function retrieves at most six relevant knowledge chunks, calls Gemini with structured output, and maps source IDs to approved portfolio links. A simple question about the case study currently being viewed is narrowed to that project alone.
 
 When the AI endpoint is unavailable or not configured, Tyla uses a recruiter-aware local fallback rather than showing a broken assistant.
 
-See `AI_SETUP.md` for model choice, Netlify configuration, retrieval behavior, accuracy boundaries, and testing.
+See `AI_SETUP.md` for model choice, Vercel configuration, retrieval behavior, accuracy boundaries, and testing.
 
 ## Refresh Tyla's knowledge
 
