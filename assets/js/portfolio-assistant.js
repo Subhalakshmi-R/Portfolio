@@ -262,14 +262,32 @@
     let awardEmotion = 0;
     let conversationHistory = [];
 
+    // Mobile: keep the chat panel inside the visible area when the on-screen keyboard opens.
+    const touchDevice = window.matchMedia?.("(pointer: coarse)").matches;
+    const viewport = window.visualViewport;
+    const fitToViewport = () => {
+      if (!viewport) return;
+      const keyboard = Math.max(0, window.innerHeight - viewport.height - viewport.offsetTop);
+      root.style.setProperty("--hf-vvh", `${Math.round(viewport.height)}px`);
+      root.style.setProperty("--hf-kb", `${Math.round(keyboard)}px`);
+      if (root.classList.contains("hf-chat-open")) messages.scrollTop = messages.scrollHeight;
+    };
+    if (viewport) {
+      viewport.addEventListener("resize", fitToViewport);
+      viewport.addEventListener("scroll", fitToViewport);
+      fitToViewport();
+    }
+
     function setPanel(open) {
       root.classList.toggle("hf-chat-open", open);
       panel.setAttribute("aria-hidden", String(!open));
       if ("inert" in panel) panel.inert = !open;
       launcher.setAttribute("aria-expanded", String(open));
+      fitToViewport();
       if (open) {
         hideBubble();
-        setTimeout(() => input.focus(), 40);
+        // On phones, wait for a tap on the input so the keyboard doesn't cover the chat right away.
+        if (!touchDevice) setTimeout(() => input.focus(), 40);
       } else launcher.focus({ preventScroll: true });
     }
 
@@ -712,7 +730,8 @@
         input.disabled = false;
         submit.disabled = false;
         panel.setAttribute("aria-busy", "false");
-        input.focus();
+        // On phones, leave the keyboard closed so the answer has the full panel to read in.
+        if (!touchDevice) input.focus();
       }
     }
 

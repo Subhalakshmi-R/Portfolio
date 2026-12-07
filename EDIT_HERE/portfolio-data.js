@@ -84,10 +84,9 @@
       { value: "4.0", label: "MS GPA", secondary: "UPE Honor Society" }
     ],
     details: [
-      { key: "experience", value: "4+ years across analytics + development + automation + enterprise systems" },      { key: "stack", value: "SQL + Python + Power BI + Qlik + AWS + Pega" },
-      { key: "range", value: "analytics + systems + development + automation + AI" },
-      { key: "learning", value: "familiarity is not the boundary", emphasis: true }
+      { key: "experience", value: "4+ years across analytics + development + automation + enterprise systems" },      { key: "stack", value: ["SQL", "Python", "Power BI", "Qlik", "AWS", "Pega"] }
     ],
+    noteHighlight: "familiarity is not the boundary",
     note: "Most recently at Mondre Energy, I turned billing, cost, and usage data into decision-ready Power BI analysis.",
     actions: [
       { label: "Explore Projects", href: "#projects", style: "primary" },
@@ -418,12 +417,12 @@
   ],
 
   leadership: [
-    { logo: "EDIT_HERE/media/logos/aws-logo.svg", logoAlt: "AWS logo",      role: "Volunteer",             org: "AWS Community Day · New Jersey",                                image: "EDIT_HERE/media/leadership/aws-volunteer.jpeg",     details: "Volunteered at AWS Community Day New Jersey, helping the event run smoothly and connecting with the local cloud community.", badges: ["Volunteering", "Cloud Community", "Event Support"] },
-    { logo: "EDIT_HERE/media/logos/verizon-logo.png",   logoAlt: "Verizon logo",  role: "Organizer",             org: "Verizon Fun Committee",                                          image: "EDIT_HERE/media/leadership/verizon-fun.jpg",         details: "Coordinated employee engagement events that brought teams together and boosted workplace morale.",              badges: ["Employee Engagement", "Team Culture", "Planning"] },
-    { logo: "EDIT_HERE/media/logos/rec-logo.png",        logoAlt: "REC logo",      role: "Vice President",        org: "Institution of Engineers India · Rajalakshmi Engineering College", image: "EDIT_HERE/media/leadership/iei.jpg",                 details: "Led student chapter initiatives and organized technical sessions that fostered academic growth.",               badges: ["Technical Sessions", "Student Leadership", "Chapter Initiatives"] },
-    { logo: "EDIT_HERE/media/logos/rec-logo.png",        logoAlt: "REC logo",      role: "College Ambassador",    org: "Rajalakshmi Engineering College",                                image: "EDIT_HERE/media/leadership/college-ambassador.jpg", details: "Hosted events, compered sessions, and promoted campus initiatives to boost student engagement and awareness.",   badges: ["Hosting", "Campus Engagement", "Communication"] },
-    { logo: "EDIT_HERE/media/logos/vanavani-logo.jpeg",  logoAlt: "Vanavani logo", role: "School Pupil Leader",    org: "Vanavani Matriculation Higher Secondary School",                  image: "EDIT_HERE/media/leadership/school-pupil-leader.jpg", details: "Represented the student body and helped organize school-wide functions in collaboration with staff.",           badges: ["Representation", "Event Support", "Coordination"] },
-    { logo: "EDIT_HERE/media/logos/vanavani-logo.jpeg",  logoAlt: "Vanavani logo", role: "Interact Club Chairman", org: "Vanavani Matriculation Higher Secondary School",                  image: "EDIT_HERE/media/leadership/interact-club.jpg",       details: "Coordinated with the Rotary Club of Ambattur to organize workshops and guest lectures that supported community engagement.", badges: ["Community", "Workshops", "Guest Lectures"] }
+    { logo: "EDIT_HERE/media/logos/aws-logo.svg", logoAlt: "AWS logo",      role: "Volunteer",             org: "AWS Community Day · New Jersey",                                image: "EDIT_HERE/media/leadership/aws-volunteer.jpeg",     details: "Volunteered at AWS Community Day New Jersey, helping the event run smoothly and connecting with the local cloud community.", badges: ["Volunteering", "Cloud Community"] },
+    { logo: "EDIT_HERE/media/logos/verizon-logo.png",   logoAlt: "Verizon logo",  role: "Organizer",             org: "Verizon Fun Committee",                                          image: "EDIT_HERE/media/leadership/verizon-fun.jpg",         details: "Coordinated employee engagement events that brought teams together and boosted workplace morale.",              badges: ["Employee Engagement", "Team Culture"] },
+    { logo: "EDIT_HERE/media/logos/rec-logo.png",        logoAlt: "REC logo",      role: "Vice President",        org: "Institution of Engineers India · Rajalakshmi Engineering College", image: "EDIT_HERE/media/leadership/iei.jpg",                 details: "Led student chapter initiatives and organized technical sessions that fostered academic growth.",               badges: ["Student Leadership", "Technical Sessions"] },
+    { logo: "EDIT_HERE/media/logos/rec-logo.png",        logoAlt: "REC logo",      role: "College Ambassador",    org: "Rajalakshmi Engineering College",                                image: "EDIT_HERE/media/leadership/college-ambassador.jpg", details: "Hosted events, compered sessions, and promoted campus initiatives to boost student engagement and awareness.",   badges: ["Campus Engagement", "Hosting"] },
+    { logo: "EDIT_HERE/media/logos/vanavani-logo.jpeg",  logoAlt: "Vanavani logo", role: "School Pupil Leader",    org: "Vanavani Matriculation Higher Secondary School",                  image: "EDIT_HERE/media/leadership/school-pupil-leader.jpg", details: "Represented the student body and helped organize school-wide functions in collaboration with staff.",           badges: ["Representation", "Coordination"] },
+    { logo: "EDIT_HERE/media/logos/vanavani-logo.jpeg",  logoAlt: "Vanavani logo", role: "Interact Club Chairman", org: "Vanavani Matriculation Higher Secondary School",                  image: "EDIT_HERE/media/leadership/interact-club.jpg",       details: "Coordinated with the Rotary Club of Ambattur to organize workshops and guest lectures that supported community engagement.", badges: ["Community", "Workshops"] }
   ],
 
   skills: [

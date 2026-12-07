@@ -146,6 +146,9 @@ body{
 }
 
 #leadership .coverflow {
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
   position: relative;
   padding-inline: 54px;
 }
@@ -746,7 +749,13 @@ body.cursor-hovering .cursor-dot{
 @media (pointer:coarse), (prefers-reduced-motion:reduce){
   .cursor-glow,
   .cursor-dot{display:none!important}
+}
+@media (prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+/* Touch devices: keep the page calm, but let Tyla (seasonal particles + reactions) stay animated. */
+@media (pointer:coarse) and (prefers-reduced-motion:no-preference){
+  :not(#hf-assistant, #hf-assistant *),:not(#hf-assistant *)::before,:not(#hf-assistant *)::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 .typewriter-text {
   min-height: 150px;
@@ -1424,8 +1433,8 @@ html[data-mode="dark"] #hf-assistant .hf-mascot{filter:drop-shadow(0 13px 11px r
 @keyframes hfFloatFx{0%{opacity:0;transform:translateY(13px) scale(.55)}24%{opacity:1}100%{opacity:0;transform:translateY(-40px) scale(1.12) rotate(9deg)}}
 @keyframes hfQuestion{0%{opacity:0;transform:translateY(8px) scale(.55)}28%,72%{opacity:1;transform:translateY(0) scale(1.15)}100%{opacity:0;transform:translateY(-17px) scale(.9)}}
 @keyframes hfPopFx{0%{opacity:0;transform:scale(.45)}30%,72%{opacity:1;transform:scale(1.15)}100%{opacity:0;transform:scale(.9) translateY(-16px)}}
-@media(max-width:620px){#hf-assistant{right:max(7px,env(safe-area-inset-right));bottom:max(7px,env(safe-area-inset-bottom));width:148px;height:186px;--hf-mascot-width:70%;--hf-bubble-width:116px;--hf-bubble-top:4px;--hf-bubble-right:0}#hf-assistant.hf-avatar-compact{width:134px;height:172px;--hf-mascot-width:57%;--hf-bubble-width:106px;--hf-bubble-top:-24px;--hf-bubble-right:4px}#hf-assistant .hf-stage{inset:12px 0 42px}#hf-assistant .hf-bubble{font-size:.62rem;padding:7px 8px}#hf-assistant .hf-mascot-toggle{top:40px;width:38px;height:38px}#hf-assistant.hf-avatar-compact .hf-mascot-toggle{top:48px}#hf-assistant .hf-chat-launcher{min-height:44px;padding:9px 11px;font-size:.66rem}#hf-assistant.hf-mascot-hidden .hf-mascot-toggle{bottom:3px}#hf-assistant.hf-chat-open{width:calc(100vw - 14px);height:min(560px,calc(100dvh - 14px))}#hf-assistant .hf-chat-panel{width:100%;height:100%;border-radius:18px}#hf-assistant .hf-chat-entry{font-size:.74rem}}
-@media(max-width:390px){#hf-assistant{width:142px;height:180px}#hf-assistant.hf-avatar-compact{width:128px;height:166px}#hf-assistant.hf-chat-open{width:calc(100vw - 14px);height:min(560px,calc(100dvh - 14px))}#hf-assistant .hf-chat-launcher{font-size:.63rem;padding-inline:9px}}
+@media(max-width:620px){#hf-assistant{right:max(7px,env(safe-area-inset-right));bottom:max(7px,env(safe-area-inset-bottom));width:148px;height:186px;--hf-mascot-width:70%;--hf-bubble-width:116px;--hf-bubble-top:4px;--hf-bubble-right:0}#hf-assistant.hf-avatar-compact{width:134px;height:172px;--hf-mascot-width:57%;--hf-bubble-width:106px;--hf-bubble-top:-24px;--hf-bubble-right:4px}#hf-assistant .hf-stage{inset:12px 0 42px}#hf-assistant .hf-bubble{font-size:.62rem;padding:7px 8px}#hf-assistant .hf-mascot-toggle{top:40px;width:38px;height:38px}#hf-assistant.hf-avatar-compact .hf-mascot-toggle{top:48px}#hf-assistant .hf-chat-launcher{min-height:44px;padding:9px 11px;font-size:.66rem}#hf-assistant.hf-mascot-hidden .hf-mascot-toggle{bottom:3px}#hf-assistant.hf-chat-open{width:calc(100vw - 14px);height:min(560px,calc(100dvh - 14px))}#hf-assistant .hf-chat-panel{width:100%;height:100%;border-radius:18px}#hf-assistant .hf-chat-entry{font-size:.74rem}#hf-assistant.hf-chat-open{bottom:calc(max(7px,env(safe-area-inset-bottom)) + var(--hf-kb,0px));height:min(460px,calc(var(--hf-vvh,100dvh) - 24px))}#hf-assistant .hf-chat-form input{font-size:16px}}
+@media(max-width:390px){#hf-assistant{width:142px;height:180px}#hf-assistant.hf-avatar-compact{width:128px;height:166px}#hf-assistant.hf-chat-open{width:calc(100vw - 14px)}#hf-assistant .hf-chat-launcher{font-size:.63rem;padding-inline:9px}}
 @media(prefers-reduced-motion:reduce){#hf-assistant,#hf-assistant *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
 
 #hf-assistant.hf-blushing .hf-mascot-shell{animation:hfBlushMotion 1.2s ease-in-out both}
@@ -2401,3 +2410,49 @@ html[data-mode="dark"] .terminal-command-grid .key,
 html[data-mode="dark"] .terminal-command-grid .value.success,
 html[data-mode="dark"] .terminal-note .comment{color:var(--dark-highlight)}
 html[data-mode="dark"] .path{color:var(--muted)}
+
+/* ---------- Certifications: DP-800 (first card) sits on top of the overlapping stack ---------- */
+#certStack .cert-stack-card{z-index:var(--stack,auto)}
+#certStack .cert-stack-card:hover,#certStack .cert-stack-card:focus-within{z-index:20}
+#certStack .cert-stack-card:first-child{scroll-snap-align:start}
+
+/* ---------- Skills: tabs on desktop (unchanged); on phones, one swipeable row of skill areas ---------- */
+#skills .skill-swipe-hint,#skills .skill-carousel-controls{display:none}
+@media(max-width:760px){
+  #skills .skill-tablist{display:none!important}
+  #skills .skill-swipe-hint{display:inline;margin-left:auto;font-size:.62rem;font-weight:850;color:var(--accent-strong,var(--accent));letter-spacing:.02em}
+  #skills .skill-panels{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scrollbar-width:none;padding:2px 2px 6px;outline:none;-webkit-overflow-scrolling:touch}
+  #skills .skill-panels::-webkit-scrollbar{display:none}
+  #skills .skill-panels .skill-panel,#skills .skill-panels .skill-panel[hidden]{display:block!important;flex:0 0 88%;height:auto;scroll-snap-align:center}
+  #skills .skill-panels .skill-panel:first-child{scroll-snap-align:start}
+  #skills .skill-panels .skill-panel:last-child{scroll-snap-align:end}
+  #skills .skill-carousel-controls{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:10px}
+  #skills .skill-nav{position:static!important;transform:none!important;flex:0 0 36px;width:36px;height:36px;padding:0;display:grid;place-items:center;border:0;border-radius:50%;font-size:22px;line-height:1;cursor:pointer}
+  #skills .skill-nav:disabled{opacity:.35;cursor:default}
+  #skills .skill-dots{display:flex;gap:7px}
+  #skills .skill-dot{width:8px;height:8px;padding:0;border:0;border-radius:999px;background:color-mix(in srgb,var(--text) 22%,transparent);cursor:pointer}
+  #skills .skill-dot.active{width:22px;background:var(--accent)}
+}
+
+/* ---------- Honors & Awards on phones: swipe the card, award chips scroll sideways ---------- */
+#awardFocus{touch-action:pan-y}
+@media(max-width:560px){
+  .award-map .award-node-grid{display:flex!important;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 8px!important}
+  .award-map .award-node-grid::-webkit-scrollbar{display:none}
+  .award-map .award-node-grid .award-orbit-node{flex:0 0 72%;scroll-snap-align:start}
+  #awardFocus.is-swiped{animation:awardSwipeIn .32s ease both}
+}
+@keyframes awardSwipeIn{from{opacity:.35;transform:translateX(10px)}to{opacity:1;transform:none}}
+
+/* ---------- Off the Clock on phones: bubbles in a swipeable strip ---------- */
+@media(max-width:720px){
+  #personal .personal-orb-field{display:flex!important;gap:18px;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory;scrollbar-width:none;padding:16px 24px 38px!important;min-height:0!important;-webkit-overflow-scrolling:touch}
+  #personal .personal-orb-field::-webkit-scrollbar{display:none}
+  #personal .personal-orb{flex:0 0 auto;width:min(30vw,108px)!important;height:min(30vw,108px)!important;scroll-snap-align:center;margin-bottom:0}
+}
+.terminal-note .terminal-note-highlight{display:block;margin-bottom:6px}
+/* Python REPL flavour for the hero terminal */
+.terminal-line .py-call{color:var(--text);font-weight:850}
+.terminal-command-grid .py-str{color:var(--accent-strong);font-weight:800}
+.terminal-command-grid .value .muted-code{font-weight:700}
+html[data-mode="dark"] .terminal-command-grid .py-str{color:var(--dark-highlight)}

@@ -341,6 +341,72 @@
       });
     }
 
+    // Phones: the bubbles form a swipeable strip (Pogo first) that glides on its own until touched.
+    const stripQuery = window.matchMedia?.("(max-width: 720px)");
+    const isStrip = () => Boolean(stripQuery?.matches) && field && field.scrollWidth > field.clientWidth + 4;
+    const centerOrb = (orb, smooth = true) => {
+      if (!field || !orb) return;
+      const left = orb.offsetLeft - field.offsetLeft - (field.clientWidth - orb.offsetWidth) / 2;
+      field.scrollTo({ left: Math.max(0, left), behavior: smooth && !reducedMotion ? "smooth" : "auto" });
+    };
+    let autoTimer = 0;
+    let autoStopped = false;
+    let autoScrolling = false;
+    const stopAuto = () => {
+      autoStopped = true;
+      clearInterval(autoTimer);
+      autoTimer = 0;
+    };
+    const startAuto = () => {
+      if (autoTimer || autoStopped || reducedMotion || panel.hidden || !isStrip()) return;
+      autoTimer = setInterval(() => {
+        if (panel.hidden || !isStrip()) return;
+        const index = orbs.findIndex((orb) => orb.dataset.personalItem === currentItemId);
+        const next = orbs[(index + 1) % orbs.length];
+        autoScrolling = true;
+        selectItem(next.dataset.personalItem);
+        centerOrb(next);
+        setTimeout(() => { autoScrolling = false; }, 700);
+      }, 4000);
+    };
+    if (field) {
+      ["touchstart", "pointerdown", "wheel"].forEach((type) => field.addEventListener(type, stopAuto, { passive: true }));
+      // When the visitor swipes, pick whichever bubble lands in the middle.
+      let swipeTimer;
+      field.addEventListener("scroll", () => {
+        if (autoScrolling || !isStrip()) return;
+        clearTimeout(swipeTimer);
+        swipeTimer = setTimeout(() => {
+          const middle = field.scrollLeft + field.clientWidth / 2;
+          const atEnd = field.scrollLeft >= field.scrollWidth - field.clientWidth - 4;
+          // The edge bubbles can't reach the middle, so pin them when the strip is at either end.
+          if (field.scrollLeft <= 4 || atEnd) { selectItem((atEnd ? orbs[orbs.length - 1] : orbs[0]).dataset.personalItem); return; }
+          let best = orbs[0];
+          orbs.forEach((orb) => {
+            const center = orb.offsetLeft - field.offsetLeft + orb.offsetWidth / 2;
+            const bestCenter = best.offsetLeft - field.offsetLeft + best.offsetWidth / 2;
+            if (Math.abs(center - middle) < Math.abs(bestCenter - middle)) best = orb;
+          });
+          if (best) selectItem(best.dataset.personalItem);
+        }, 120);
+      }, { passive: true });
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) startAuto();
+            else { clearInterval(autoTimer); autoTimer = 0; }
+          });
+        }, { threshold: 0.4 }).observe(field);
+      }
+    }
+    reveal.addEventListener("click", () => {
+      if (panel.hidden || !isStrip()) return;
+      // Start on Pogo each time the section opens.
+      const first = orbs.find((orb) => orb.dataset.personalItem === personal.defaultItem) || orbs[0];
+      if (first) { selectItem(first.dataset.personalItem); requestAnimationFrame(() => centerOrb(first, false)); }
+      startAuto();
+    });
+
     setView(personal.defaultView);
     if (location.hash === "#personal") openPersonal(false);
   }

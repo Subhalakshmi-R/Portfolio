@@ -80,7 +80,8 @@
       byId("profileSummary").hidden = !hero.summary;
     }
     if (byId("heroRole")) byId("heroRole").textContent = hero.role || "";
-    if (byId("heroNote")) byId("heroNote").textContent = hero.note || "";
+    const highlight = hero.noteHighlight ? `<span class="comment terminal-note-highlight"># ${escapeHtml(hero.noteHighlight)}</span>` : "";
+    setHtml("heroNote", highlight + escapeHtml(hero.note || ""));
     const years = experienceLabel();
     setHtml("profileStats", (hero.facts || []).map((fact) => {
       const value = fact.value === "auto" || (fact.key === "experienceYears" && !fact.value) ? years : fact.value;
@@ -90,7 +91,12 @@
     }).join(""));
     setHtml("heroDetails", (hero.details || []).map((item) => {
       const value = item.key === "experience" && item.value === "auto" ? `${years} years` : item.value;
-      return `<div><span class="key">${escapeHtml(item.key)}</span><span class="operator">=</span><span class="value${item.emphasis ? " success" : ""}">${escapeHtml(value)}</span></div>`;
+      // Python-style values: strings in quotes, arrays as lists.
+      const pyString = (text) => `<span class="py-str">"${escapeHtml(text)}"</span>`;
+      const pyValue = Array.isArray(value)
+        ? `<span class="muted-code">[</span>${value.map(pyString).join('<span class="muted-code">, </span>')}<span class="muted-code">]</span>`
+        : pyString(value);
+      return `<div><span class="key">${escapeHtml(item.key)}</span><span class="operator">=</span><span class="value${item.emphasis ? " success" : ""}">${pyValue}</span></div>`;
     }).join(""));
     setHtml("heroActions", (hero.actions || []).map((action) => `<a class="btn ${escapeHtml(action.style || "ghost")}" href="${escapeHtml(action.href)}">${escapeHtml(action.label)}</a>`).join(""));
   }
@@ -196,7 +202,8 @@
       const items = (group.items || []).map((skill) => `<span class="skill-pill"><img src="${imageBase}/icons/skills/${escapeHtml(skill.icon)}" alt="" aria-hidden="true" loading="lazy" decoding="async">${escapeHtml(skill.label)}</span>`).join("");
       return `<section class="skill-panel" id="skill-panel-${index + 1}" role="tabpanel" aria-labelledby="skill-tab-${index + 1}" data-skill-panel="${index + 1}"${index === 0 ? "" : " hidden"}><div class="skill-panel-head"><div><p class="eyebrow">Selected area</p><h3>${escapeHtml(group.title)}</h3></div><span>${(group.items || []).length} tools</span></div><div class="skill-icons">${items}</div></section>`;
     }).join("");
-    setHtml("skillGrid", `<div class="skill-explorer"><div class="skill-summary" aria-label="${groups.length} skill areas and ${totalTools} tools"><strong>${groups.length}</strong><span>skill areas</span><i></i><strong>${totalTools}</strong><span>tools</span></div><div class="skill-tablist" role="tablist" aria-label="Skill areas">${tabs}</div><div class="skill-panels">${panels}</div></div>`);
+    const dots = groups.map((group, index) => `<button class="skill-dot${index === 0 ? " active" : ""}" type="button" data-skill-dot="${index}" aria-label="Show ${escapeHtml(group.title)}" aria-pressed="${index === 0}"></button>`).join("");
+    setHtml("skillGrid", `<div class="skill-explorer"><div class="skill-summary" aria-label="${groups.length} skill areas and ${totalTools} tools"><strong>${groups.length}</strong><span>skill areas</span><i></i><strong>${totalTools}</strong><span>tools</span><span class="skill-swipe-hint" aria-hidden="true">Swipe →</span></div><div class="skill-tablist" role="tablist" aria-label="Skill areas">${tabs}</div><div class="skill-panels" id="skillTrack">${panels}</div><div class="skill-carousel-controls"><button class="round-btn skill-nav" type="button" data-skill-step="-1" aria-label="Previous skill area">‹</button><div class="skill-dots">${dots}</div><button class="round-btn skill-nav" type="button" data-skill-step="1" aria-label="Next skill area">›</button></div></div>`);
   }
 
   function contentDateRank(item) {
@@ -213,9 +220,10 @@
 
   function renderCertifications() {
     const certifications = [...(data.certifications || [])].sort((a, b) => (Number(a.displayOrder) || 9999) - (Number(b.displayOrder) || 9999) || contentDateRank(b) - contentDateRank(a));
-    setHtml("certStack", certifications.map((item) => {
+    setHtml("certStack", certifications.map((item, index) => {
       const inProgress = /progress/i.test(item.status || "");
-      return `<article class="cert-stack-card ${inProgress ? "progress" : "completed"}"><span class="cert-icon"><img src="${escapeHtml(item.img)}" alt="${escapeHtml(item.alt)}" loading="lazy" decoding="async"></span><p class="eyebrow">${escapeHtml(item.status || (inProgress ? "In Progress" : "Completed"))}</p><h3>${escapeHtml(item.name)}</h3><p>${escapeHtml(item.desc)}</p></article>`;
+      // Earlier cards sit on top of the overlapping stack, so the first (DP-800) is the one in full view.
+      return `<article class="cert-stack-card ${inProgress ? "progress" : "completed"}" style="--stack:${certifications.length - index}"><span class="cert-icon"><img src="${escapeHtml(item.img)}" alt="${escapeHtml(item.alt)}" loading="lazy" decoding="async"></span><p class="eyebrow">${escapeHtml(item.status || (inProgress ? "In Progress" : "Completed"))}</p><h3>${escapeHtml(item.name)}</h3><p>${escapeHtml(item.desc)}</p></article>`;
     }).join(""));
   }
 

@@ -94,6 +94,35 @@
   document.getElementById("leaderPrev")?.addEventListener("click", () => showLeader(leaderIndex - 1));
   showLeader(0);
 
+  // Swipe left/right on the leadership cards (touch, pen, or mouse drag).
+  const leaderCoverflow = document.getElementById("leadershipCoverflow");
+  if (leaderCoverflow && leaderCards.length > 1) {
+    let startX = 0;
+    let startY = 0;
+    let tracking = false;
+    leaderCoverflow.addEventListener("pointerdown", (event) => {
+      if (event.pointerType === "mouse" && event.button !== 0) return;
+      tracking = true;
+      startX = event.clientX;
+      startY = event.clientY;
+    });
+    const finishSwipe = (event) => {
+      if (!tracking) return;
+      tracking = false;
+      const dx = event.clientX - startX;
+      const dy = event.clientY - startY;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.2) return;
+      showLeader(leaderIndex + (dx < 0 ? 1 : -1));
+      // Don't let the end of a drag also count as a click on a card link.
+      const swallowClick = (clickEvent) => { clickEvent.preventDefault(); clickEvent.stopPropagation(); };
+      leaderCoverflow.addEventListener("click", swallowClick, { capture: true, once: true });
+      setTimeout(() => leaderCoverflow.removeEventListener("click", swallowClick, { capture: true }), 0);
+    };
+    leaderCoverflow.addEventListener("pointerup", finishSwipe);
+    leaderCoverflow.addEventListener("pointercancel", () => { tracking = false; });
+    leaderCoverflow.addEventListener("dragstart", (event) => event.preventDefault());
+  }
+
   const awardFocus = document.getElementById("awardFocus");
   const awardNodes = [...document.querySelectorAll(".award-orbit-node")];
 
@@ -132,6 +161,35 @@
     node.addEventListener("click", () => activateAward(node));
     node.addEventListener("focus", () => activateAward(node));
   });
+
+  if (awardFocus && awardNodes.length > 1) {
+    let awardStartX = 0;
+    let awardStartY = 0;
+    let awardTracking = false;
+    awardFocus.addEventListener("pointerdown", (event) => {
+      if (event.pointerType === "mouse") return;
+      awardTracking = true;
+      awardStartX = event.clientX;
+      awardStartY = event.clientY;
+    });
+    awardFocus.addEventListener("pointerup", (event) => {
+      if (!awardTracking) return;
+      awardTracking = false;
+      const dx = event.clientX - awardStartX;
+      const dy = event.clientY - awardStartY;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.2) return;
+      const current = Math.max(0, awardNodes.findIndex((node) => node.classList.contains("active")));
+      const next = awardNodes[(current + (dx < 0 ? 1 : -1) + awardNodes.length) % awardNodes.length];
+      activateAward(next);
+      // Keep the matching chip in view in the strip below.
+      const strip = next.parentElement;
+      if (strip && strip.scrollWidth > strip.clientWidth) strip.scrollTo({ left: next.offsetLeft - strip.offsetLeft - 12, behavior: reducedMotion ? "auto" : "smooth" });
+      awardFocus.classList.remove("is-swiped");
+      void awardFocus.offsetWidth;
+      awardFocus.classList.add("is-swiped");
+    });
+    awardFocus.addEventListener("pointercancel", () => { awardTracking = false; });
+  }
 
   const responsiveUpdates = [];
 
@@ -293,6 +351,52 @@
     });
   });
   if (skillTabs[0]) selectSkill(skillTabs[0].dataset.skillTab);
+
+  // Phones only: skill areas become one swipeable row, with arrows and dots (desktop keeps the tabs).
+  const skillTrack = document.getElementById("skillTrack");
+  if (skillTrack) {
+    const skillPanels = [...skillTrack.querySelectorAll(".skill-panel")];
+    const skillDots = [...document.querySelectorAll("[data-skill-dot]")];
+    const prevSkill = document.querySelector('[data-skill-step="-1"]');
+    const nextSkill = document.querySelector('[data-skill-step="1"]');
+    const currentSkill = () => {
+      const left = skillTrack.scrollLeft;
+      let best = 0;
+      skillPanels.forEach((panel, index) => {
+        if (Math.abs(panel.offsetLeft - skillTrack.offsetLeft - left) < Math.abs(skillPanels[best].offsetLeft - skillTrack.offsetLeft - left)) best = index;
+      });
+      return best;
+    };
+    const goToSkill = (index) => {
+      const target = skillPanels[Math.max(0, Math.min(skillPanels.length - 1, index))];
+      if (target) skillTrack.scrollTo({ left: target.offsetLeft - skillTrack.offsetLeft, behavior: reducedMotion ? "auto" : "smooth" });
+    };
+    const syncSkills = () => {
+      const active = currentSkill();
+      const max = skillTrack.scrollWidth - skillTrack.clientWidth - 2;
+      skillDots.forEach((dot, index) => {
+        dot.classList.toggle("active", index === active);
+        dot.setAttribute("aria-pressed", String(index === active));
+      });
+      if (prevSkill) prevSkill.disabled = skillTrack.scrollLeft <= 2;
+      if (nextSkill) nextSkill.disabled = skillTrack.scrollLeft >= max;
+    };
+    skillDots.forEach((dot) => dot.addEventListener("click", () => goToSkill(Number(dot.dataset.skillDot))));
+    prevSkill?.addEventListener("click", () => goToSkill(currentSkill() - 1));
+    nextSkill?.addEventListener("click", () => goToSkill(currentSkill() + 1));
+    skillTrack.addEventListener("keydown", (event) => {
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      event.preventDefault();
+      goToSkill(currentSkill() + (event.key === "ArrowRight" ? 1 : -1));
+    });
+    let skillScrollTimer;
+    skillTrack.addEventListener("scroll", () => {
+      clearTimeout(skillScrollTimer);
+      skillScrollTimer = setTimeout(syncSkills, 60);
+    }, { passive: true });
+    window.addEventListener("resize", syncSkills, { passive: true });
+    syncSkills();
+  }
 
   let resizeTimer;
   window.addEventListener("resize", () => {
