@@ -74,7 +74,7 @@
   },
 
   hero: {
-    photo: "EDIT_HERE/media/profile/profile.jpeg",
+    photo: "EDIT_HERE/media/profile/profile.jpg",
     photoAlt: "Portrait of Subhalakshmi Ramasundaram",
     headline: "As a data analyst, I know exactly where my data resides. Query my AI assistant and go straight to the source.",
     summary: "",
