@@ -2480,3 +2480,4 @@ html[data-mode="dark"] .terminal-command-grid .py-str{color:var(--dark-highlight
   .ambient-scene .ambient-helix i{animation:helixBob 2.2s ease-in-out calc(var(--i,0) * -.22s) infinite!important}
 }
 @keyframes helixBob{0%,100%{translate:0 0}50%{translate:0 -7px}}
+#personalPanel .personal-panel-head[hidden]{display:none!important}

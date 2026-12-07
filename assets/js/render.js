@@ -259,7 +259,12 @@
     if (!personal) return;
     if (byId("personalGateTitle")) byId("personalGateTitle").textContent = personal.title || "";
     if (byId("personalTeaser")) byId("personalTeaser").textContent = personal.teaser || "";
-    if (byId("personalIntro")) byId("personalIntro").textContent = personal.intro || "";
+    if (byId("personalIntro")) {
+      byId("personalIntro").textContent = personal.intro || "";
+      // No intro text: hide the empty row so the bubbles sit right under the switch.
+      const head = byId("personalIntro").closest(".personal-panel-head");
+      if (head) head.hidden = !personal.intro;
+    }
     const items = personal.items || [];
     if (!items.length) return;
     const defaultIndex = Math.max(0, items.findIndex((item) => item.id === personal.defaultItem));
