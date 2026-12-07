@@ -29,7 +29,7 @@
         }
       ]
     },
-    "heroNote": "Today at Penske, I'm in a new lane, steering transportation data into clear analysis and Qlik dashboards.",
+    "heroNote": "Today at Penske, I'm steering transportation data into clear analysis and Qlik dashboards.",
     "recruiterSummary": "Subhalakshmi Ramasundaram is a Data Analyst at Penske and an AI & automation builder with 4+ years across analytics, enterprise engineering, and automation. She works across SQL, Qlik, Power BI, Python, PySpark, AWS (S3, Athena, SageMaker), Snowflake, and IBM i, and pairs that toolkit with clear stakeholder communication to turn ambiguous business questions into decision-ready analysis.",
     "recruiterAnswer": "Subhalakshmi Ramasundaram is currently a Data Analyst at Penske, running diagnostic analyses to find what's going wrong, researching the questions behind it, and building Qlik dashboards, on data from Amazon S3, IBM i, and Snowflake queried with SQL in AWS Athena and prepared in Python on SageMaker. She brings 4+ years across analytics, engineering, and automation, a 4.0 MS in Information Systems, and Microsoft DP-800 and DP-600 certifications. Earlier, she was promoted within one year at Verizon and owned a deployment automation tool, and at Mondre Energy she used Power BI and Python to make billing, cost, and usage data decision-ready.",
     "proofPoints": [
