@@ -122,8 +122,8 @@
     for (let i = 0; i < count; i += 1) {
       const [kind, color] = recipes[i % recipes.length];
       const x = ((i * 37) % 92) + 4;              // spread across the stage
-      const delay = -((i * 1.37) % 9).toFixed(2);  // negative = already mid-flight on load
-      const duration = (6 + ((i * 7) % 5)).toFixed(1);
+      const delay = -((i * 0.83) % 5).toFixed(2);  // negative = already mid-flight on load
+      const duration = (3.2 + ((i * 7) % 5) * 0.55).toFixed(1); // 3.2s - 5.4s per fall
       const size = kind === "bubble" ? 11 + ((i * 5) % 9) : 12 + ((i * 3) % 8);
       const depth = ((i * 53) % 120) - 60;          // translateZ for parallax depth
       const drift = (((i * 29) % 40) - 20);

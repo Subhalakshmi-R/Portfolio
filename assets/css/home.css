@@ -1433,7 +1433,7 @@ html[data-mode="dark"] #hf-assistant .hf-mascot{filter:drop-shadow(0 13px 11px r
 @keyframes hfFloatFx{0%{opacity:0;transform:translateY(13px) scale(.55)}24%{opacity:1}100%{opacity:0;transform:translateY(-40px) scale(1.12) rotate(9deg)}}
 @keyframes hfQuestion{0%{opacity:0;transform:translateY(8px) scale(.55)}28%,72%{opacity:1;transform:translateY(0) scale(1.15)}100%{opacity:0;transform:translateY(-17px) scale(.9)}}
 @keyframes hfPopFx{0%{opacity:0;transform:scale(.45)}30%,72%{opacity:1;transform:scale(1.15)}100%{opacity:0;transform:scale(.9) translateY(-16px)}}
-@media(max-width:620px){#hf-assistant{right:max(7px,env(safe-area-inset-right));bottom:max(7px,env(safe-area-inset-bottom));width:148px;height:186px;--hf-mascot-width:70%;--hf-bubble-width:116px;--hf-bubble-top:4px;--hf-bubble-right:0}#hf-assistant.hf-avatar-compact{width:134px;height:172px;--hf-mascot-width:57%;--hf-bubble-width:106px;--hf-bubble-top:-24px;--hf-bubble-right:4px}#hf-assistant .hf-stage{inset:12px 0 42px}#hf-assistant .hf-bubble{font-size:.62rem;padding:7px 8px}#hf-assistant .hf-mascot-toggle{top:40px;width:38px;height:38px}#hf-assistant.hf-avatar-compact .hf-mascot-toggle{top:48px}#hf-assistant .hf-chat-launcher{min-height:44px;padding:9px 11px;font-size:.66rem}#hf-assistant.hf-mascot-hidden .hf-mascot-toggle{bottom:3px}#hf-assistant.hf-chat-open{width:calc(100vw - 14px);height:min(560px,calc(100dvh - 14px))}#hf-assistant .hf-chat-panel{width:100%;height:100%;border-radius:18px}#hf-assistant .hf-chat-entry{font-size:.74rem}#hf-assistant.hf-chat-open{bottom:calc(max(7px,env(safe-area-inset-bottom)) + var(--hf-kb,0px));height:min(460px,calc(var(--hf-vvh,100dvh) - 24px))}#hf-assistant .hf-chat-form input{font-size:16px}}
+@media(max-width:620px){#hf-assistant{right:max(7px,env(safe-area-inset-right));bottom:max(7px,env(safe-area-inset-bottom));width:148px;height:186px;--hf-mascot-width:70%;--hf-bubble-width:116px;--hf-bubble-top:4px;--hf-bubble-right:0}#hf-assistant.hf-avatar-compact{width:134px;height:172px;--hf-mascot-width:57%;--hf-bubble-width:106px;--hf-bubble-top:-24px;--hf-bubble-right:4px}#hf-assistant .hf-stage{inset:12px 0 42px}#hf-assistant .hf-bubble{font-size:.62rem;padding:7px 8px}#hf-assistant .hf-mascot-toggle{top:40px;width:38px;height:38px}#hf-assistant.hf-avatar-compact .hf-mascot-toggle{top:48px}#hf-assistant .hf-chat-launcher{min-height:44px;padding:9px 11px;font-size:.66rem}#hf-assistant.hf-mascot-hidden .hf-mascot-toggle{bottom:3px}#hf-assistant.hf-chat-open{width:calc(100vw - 14px);height:min(560px,calc(100dvh - 14px))}#hf-assistant .hf-chat-panel{width:100%;height:100%;border-radius:18px}#hf-assistant .hf-chat-entry{font-size:.74rem}}
 @media(max-width:390px){#hf-assistant{width:142px;height:180px}#hf-assistant.hf-avatar-compact{width:128px;height:166px}#hf-assistant.hf-chat-open{width:calc(100vw - 14px)}#hf-assistant .hf-chat-launcher{font-size:.63rem;padding-inline:9px}}
 @media(prefers-reduced-motion:reduce){#hf-assistant,#hf-assistant *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
 
@@ -1731,7 +1731,7 @@ html[data-background="prism"] #hf-assistant .hf-chat-launcher{box-shadow:0 14px 
   #projects .project-treemap .pj-tile,#projects .project-treemap .pj-tile:nth-child(n){grid-column:span 1;grid-row:span 1;border-radius:18px}
   #projects .project-treemap .pj-tile:nth-child(1){grid-column:span 2;grid-row:span 2}
   #projects .project-treemap .pj-tile:nth-child(2){grid-column:span 2;grid-row:span 1}
-  #projects .project-treemap .pj-tile:nth-child(1) .pj-name{font-size:1.35rem}
+  #projects .project-treemap .pj-tile:nth-child(1) .pj-name{font-size:.95rem;line-height:1.15;max-width:100%}
   #projects .project-treemap .pj-name{font-size:.9rem}
   #projects .project-treemap .pj-cat{font-size:.58rem}
   #projects .pj-index{width:28px;height:28px;right:9px;top:9px}
@@ -2456,3 +2456,22 @@ html[data-mode="dark"] .path{color:var(--muted)}
 .terminal-command-grid .py-str{color:var(--accent-strong);font-weight:800}
 .terminal-command-grid .value .muted-code{font-weight:700}
 html[data-mode="dark"] .terminal-command-grid .py-str{color:var(--dark-highlight)}
+
+/* ---------- Leadership: every card is the same size ---------- */
+/* Wide screens: JS sets --leader-h to the tallest card's height. */
+#leadership .coverflow .leader-card{min-height:var(--leader-h,490px)}
+/* Smaller screens: all cards share one grid cell, so the section is always as tall as the tallest card. */
+@media(max-width:1040px){
+  #leadership .coverflow{display:grid!important;height:auto!important;min-height:0!important}
+  #leadership .coverflow .leader-card,#leadership .coverflow .leader-card.is-left,#leadership .coverflow .leader-card.is-right,#leadership .coverflow .leader-card.is-hidden,#leadership .coverflow .leader-card.is-active{grid-area:1/1;display:block!important;position:relative!important;left:auto!important;top:auto!important;transform:none!important;filter:none!important;min-height:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility .3s ease}
+  #leadership .coverflow .leader-card.is-active{opacity:1;visibility:visible;pointer-events:auto}
+}
+/* Phones: a visible swipe hint under the card */
+.leader-swipe-hint{display:none}
+@media(max-width:760px){
+  .leader-swipe-hint{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0 0;font-size:.74rem;font-weight:850;color:var(--muted);letter-spacing:.02em;transition:opacity .4s ease}
+  .leader-swipe-hint span{font-size:1.05rem;color:var(--accent-strong,var(--accent))}
+  .leader-swipe-hint.is-done{opacity:.55}
+}
+/* Featured project (SpendWise) title: a step smaller on tablets */
+@media(min-width:561px) and (max-width:760px){#projects .pj-tile:nth-child(1) .pj-name{font-size:1.25rem}}

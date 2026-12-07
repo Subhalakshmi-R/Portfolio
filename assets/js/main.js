@@ -96,6 +96,37 @@
 
   // Swipe left/right on the leadership cards (touch, pen, or mouse drag).
   const leaderCoverflow = document.getElementById("leadershipCoverflow");
+
+  // Every leadership card gets the height of the tallest one, so nothing jumps while browsing.
+  // (Small screens stack the cards in one grid cell in CSS, which does the same job.)
+  const equalizeLeaders = () => {
+    if (!leaderCoverflow) return;
+    leaderCoverflow.style.removeProperty("--leader-h");
+    if (window.matchMedia("(max-width: 1040px)").matches) return;
+    const tallest = Math.max(0, ...leaderCards.map((card) => card.scrollHeight));
+    if (tallest) leaderCoverflow.style.setProperty("--leader-h", `${Math.ceil(tallest)}px`);
+  };
+  equalizeLeaders();
+  leaderCards.forEach((card) => card.querySelectorAll("img").forEach((img) => { if (!img.complete) img.addEventListener("load", equalizeLeaders, { once: true }); }));
+  window.addEventListener("load", equalizeLeaders, { once: true });
+  let leaderResizeTimer;
+  window.addEventListener("resize", () => { clearTimeout(leaderResizeTimer); leaderResizeTimer = setTimeout(equalizeLeaders, 150); }, { passive: true });
+
+  // Phones: show a swipe hint and give the card a small nudge the first time it comes into view.
+  const leaderHint = document.getElementById("leaderSwipeHint");
+  if (leaderCoverflow && leaderHint && leaderCards.length > 1) {
+    const hideHint = () => leaderHint.classList.add("is-done");
+    leaderCoverflow.addEventListener("pointerdown", hideHint, { once: true });
+    if (!reducedMotion && "IntersectionObserver" in window && leaderCards[0].animate) {
+      const nudgeObserver = new IntersectionObserver((entries) => {
+        if (!entries.some((entry) => entry.isIntersecting) || !window.matchMedia("(max-width: 760px)").matches) return;
+        nudgeObserver.disconnect();
+        const active = leaderCoverflow.querySelector(".leader-card.is-active");
+        active?.animate([{ transform: "translateX(0)" }, { transform: "translateX(-26px)" }, { transform: "translateX(0)" }, { transform: "translateX(-12px)" }, { transform: "translateX(0)" }], { duration: 1100, easing: "ease-in-out", delay: 350 });
+      }, { threshold: 0.55 });
+      nudgeObserver.observe(leaderCoverflow);
+    }
+  }
   if (leaderCoverflow && leaderCards.length > 1) {
     let startX = 0;
     let startY = 0;

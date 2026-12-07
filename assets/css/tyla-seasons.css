@@ -82,3 +82,22 @@
   #hf-assistant .hf-season-btn svg{width:11px;height:11px}
 }
 @media(prefers-reduced-motion:reduce){#hf-assistant.hf-season-pop .hf-mascot-shell{animation:none}}
+
+/* ---------- Chat window size (shared by every page; this file loads after the page styles) ---------- */
+#hf-assistant .hf-chat-panel,#hf-assistant.hf-chat-open{width:min(clamp(380px,32vw,460px),calc(100vw - 20px));height:min(clamp(520px,78dvh,720px),calc(100dvh - 24px))}
+#hf-assistant.hf-chat-open .hf-chat-panel{width:100%;height:100%}
+#hf-assistant .hf-chat-head strong{font-size:.95rem}
+#hf-assistant .hf-chat-head span{font-size:.72rem}
+#hf-assistant .hf-chat-messages{padding:16px;gap:11px}
+#hf-assistant .hf-chat-entry{font-size:.84rem;line-height:1.55;padding:10px 13px}
+#hf-assistant .hf-chat-links a{font-size:.74rem}
+#hf-assistant .hf-quick-prompt{font-size:.72rem;max-width:260px}
+#hf-assistant .hf-chat-form input{font-size:.88rem}
+#hf-assistant .hf-chat-form button{font-size:.8rem;padding-inline:16px}
+/* Phones: nearly full screen, sits above the on-screen keyboard, 16px input so iOS doesn't zoom */
+@media(max-width:620px){
+  #hf-assistant.hf-chat-open{width:calc(100vw - 14px);height:min(680px,calc(var(--hf-vvh,100dvh) - 24px));bottom:calc(max(7px,env(safe-area-inset-bottom)) + var(--hf-kb,0px))}
+  #hf-assistant .hf-chat-panel{border-radius:18px}
+  #hf-assistant .hf-chat-entry{font-size:.9rem;max-width:92%}
+  #hf-assistant .hf-chat-form input{font-size:16px}
+}

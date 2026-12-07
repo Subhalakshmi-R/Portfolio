@@ -20,8 +20,8 @@
           "body": "Shifted into transportation analytics and keep tuning my learning MPG, so every mile of data delivers more insight per gallon."
         },
         {
-          "title": "Multi-cloud dashboard driver:",
-          "body": "Build Qlik dashboards on data steered in from AWS Athena, SageMaker, IBM i, and Snowflake."
+          "title": "Merging lanes:",
+          "body": "Combine data from Amazon S3, IBM i, and Snowflake into a single view in Qlik, using SQL in AWS Athena and Python on SageMaker along the way."
         },
         {
           "title": "Decisions with a full tank:",

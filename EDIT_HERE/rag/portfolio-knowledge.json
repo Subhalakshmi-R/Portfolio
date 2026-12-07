@@ -1,7 +1,7 @@
 {
   "version": "2026-12-02.1",
   "owner": "Subhalakshmi Ramasundaram",
-  "generatedAt": "2026-12-07T05:52:57.051Z",
+  "generatedAt": "2026-12-07T06:59:22.231Z",
   "documents": [
     {
       "id": "recruiter-overview",
@@ -26,7 +26,7 @@
     {
       "id": "experience-penske",
       "title": "Penske",
-      "content": "Data Analyst · Oct 2026 - Present · Reading, PA\nSubha runs diagnostic analyses to find what's going wrong, researches new questions and approaches, and builds Qlik dashboards that support decision-making in transportation, pulling data from Amazon S3, IBM i, and Snowflake, querying S3 data with SQL in AWS Athena, and using SageMaker for Python-based data preparation and analysis, while ramping up quickly in a new domain.\nNew lane, full throttle: Shifted into transportation analytics and keep tuning my learning MPG, so every mile of data delivers more insight per gallon.\nMulti-cloud dashboard driver: Build Qlik dashboards on data steered in from AWS Athena, SageMaker, IBM i, and Snowflake.\nDecisions with a full tank: Turn fleet and operations data into clear analysis that keeps decision-making moving in the right direction.",
+      "content": "Data Analyst · Oct 2026 - Present · Reading, PA\nSubha runs diagnostic analyses to find what's going wrong, researches new questions and approaches, and builds Qlik dashboards that support decision-making in transportation, pulling data from Amazon S3, IBM i, and Snowflake, querying S3 data with SQL in AWS Athena, and using SageMaker for Python-based data preparation and analysis, while ramping up quickly in a new domain.\nNew lane, full throttle: Shifted into transportation analytics and keep tuning my learning MPG, so every mile of data delivers more insight per gallon.\nMerging lanes: Combine data from Amazon S3, IBM i, and Snowflake into a single view in Qlik, using SQL in AWS Athena and Python on SageMaker along the way.\nDecisions with a full tank: Turn fleet and operations data into clear analysis that keeps decision-making moving in the right direction.",
       "url": "index.html#experience",
       "metadata": {
         "section": "experience",
@@ -241,7 +241,7 @@
     {
       "id": "leadership-1",
       "title": "Volunteer",
-      "content": "AWS Community Day · New Jersey\nVolunteered at AWS Community Day New Jersey, helping the event run smoothly and connecting with the local cloud community.\nVolunteering, Cloud Community, Event Support",
+      "content": "AWS Community Day · New Jersey\nVolunteered at AWS Community Day New Jersey, helping the event run smoothly and connecting with the local cloud community.\nVolunteering, Cloud Community",
       "url": "index.html#leadership",
       "metadata": {
         "section": "leadership"
@@ -250,7 +250,7 @@
     {
       "id": "leadership-2",
       "title": "Organizer",
-      "content": "Verizon Fun Committee\nCoordinated employee engagement events that brought teams together and boosted workplace morale.\nEmployee Engagement, Team Culture, Planning",
+      "content": "Verizon Fun Committee\nCoordinated employee engagement events that brought teams together and boosted workplace morale.\nEmployee Engagement, Team Culture",
       "url": "index.html#leadership",
       "metadata": {
         "section": "leadership"
@@ -259,7 +259,7 @@
     {
       "id": "leadership-3",
       "title": "Vice President",
-      "content": "Institution of Engineers India · Rajalakshmi Engineering College\nLed student chapter initiatives and organized technical sessions that fostered academic growth.\nTechnical Sessions, Student Leadership, Chapter Initiatives",
+      "content": "Institution of Engineers India · Rajalakshmi Engineering College\nLed student chapter initiatives and organized technical sessions that fostered academic growth.\nStudent Leadership, Technical Sessions",
       "url": "index.html#leadership",
       "metadata": {
         "section": "leadership"
@@ -268,7 +268,7 @@
     {
       "id": "leadership-4",
       "title": "College Ambassador",
-      "content": "Rajalakshmi Engineering College\nHosted events, compered sessions, and promoted campus initiatives to boost student engagement and awareness.\nHosting, Campus Engagement, Communication",
+      "content": "Rajalakshmi Engineering College\nHosted events, compered sessions, and promoted campus initiatives to boost student engagement and awareness.\nCampus Engagement, Hosting",
       "url": "index.html#leadership",
       "metadata": {
         "section": "leadership"
@@ -277,7 +277,7 @@
     {
       "id": "leadership-5",
       "title": "School Pupil Leader",
-      "content": "Vanavani Matriculation Higher Secondary School\nRepresented the student body and helped organize school-wide functions in collaboration with staff.\nRepresentation, Event Support, Coordination",
+      "content": "Vanavani Matriculation Higher Secondary School\nRepresented the student body and helped organize school-wide functions in collaboration with staff.\nRepresentation, Coordination",
       "url": "index.html#leadership",
       "metadata": {
         "section": "leadership"
@@ -286,7 +286,7 @@
     {
       "id": "leadership-6",
       "title": "Interact Club Chairman",
-      "content": "Vanavani Matriculation Higher Secondary School\nCoordinated with the Rotary Club of Ambattur to organize workshops and guest lectures that supported community engagement.\nCommunity, Workshops, Guest Lectures",
+      "content": "Vanavani Matriculation Higher Secondary School\nCoordinated with the Rotary Club of Ambattur to organize workshops and guest lectures that supported community engagement.\nCommunity, Workshops",
       "url": "index.html#leadership",
       "metadata": {
         "section": "leadership"

@@ -140,7 +140,7 @@
       const href = contactHref(contact);
       return `<a class="connect-btn" href="${escapeHtml(href)}"${externalAttrs(href)}>${icons[contact.type] || icons.website}<span>${escapeHtml(contact.label)}</span></a>`;
     }).join("");
-    setHtml("siteFooter", `<div class="connect-footer"><div class="connect-copy"><span class="eyebrow">Contact</span><h2>Let's discuss the opportunity</h2><p>Hiring for data, analytics, business systems, or AI-enabled delivery? I'd be glad to share how my experience could support your team.</p></div><div class="connect-actions">${buttons}</div></div>`);
+    setHtml("siteFooter", `<div class="connect-footer"><div class="connect-copy"><span class="eyebrow">Contact</span><h2>Let's discuss the opportunity</h2><p>Hiring for data, analytics, or AI-enabled delivery? I'd be glad to share how my experience could support your team.</p></div><div class="connect-actions">${buttons}</div></div>`);
   }
 
   function experienceCard(job, compact = false) {
@@ -191,7 +191,7 @@
   }
 
   function renderLeadership() {
-    setHtml("leadershipCoverflow", (data.leadership || []).map((item) => `<article class="leader-card"><div class="logo-row"><div class="logo-box"><img src="${escapeHtml(item.logo)}" alt="${escapeHtml(item.logoAlt)}" loading="lazy" decoding="async"></div><div><h3>${escapeHtml(item.role)}</h3><p>${escapeHtml(item.org)}</p></div></div><div class="media image-slot" data-name="${escapeHtml(imageName(item.image))}"><img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.role)} at ${escapeHtml(item.org)}" loading="lazy" decoding="async"></div><p class="leader-details">${escapeHtml(item.details)}</p>${badges(item.badges)}</article>`).join(""));
+    setHtml("leadershipCoverflow", (data.leadership || []).map((item) => `<article class="leader-card"><div class="logo-row"><div class="logo-box"><img src="${escapeHtml(item.logo)}" alt="${escapeHtml(item.logoAlt)}" loading="lazy" decoding="async"></div><div><h3>${escapeHtml(item.role)}</h3><p>${escapeHtml(item.org)}</p></div></div><div class="media image-slot" data-name="${escapeHtml(imageName(item.image))}"><img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.role)} at ${escapeHtml(item.org)}" loading="lazy" decoding="async"></div><p class="leader-details">${escapeHtml(item.details)}</p></article>`).join(""));
   }
 
   function renderSkills() {
