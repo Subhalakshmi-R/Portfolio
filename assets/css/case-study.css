@@ -320,3 +320,22 @@ html[data-mode="dark"] #hf-assistant .hf-mascot{filter:drop-shadow(0 13px 11px r
 .personal-photo-frame .puzzle-hint{position:absolute;z-index:3;left:50%;bottom:10px;transform:translateX(-50%);padding:5px 11px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;font-size:.68rem;font-weight:850;letter-spacing:.02em;white-space:nowrap;pointer-events:none;backdrop-filter:blur(6px);transition:opacity .3s ease}
 .personal-photo-frame.is-puzzle[data-focus] .puzzle-hint{opacity:0}
 @media (prefers-reduced-motion:reduce){.personal-photo-frame.is-puzzle .puzzle-piece{transition:none}}
+
+/* Dark theme: mint text highlights instead of blue (light theme unchanged). */
+html[data-mode="dark"]{--dark-highlight:#8ee6c9;--dark-highlight-soft:#7fcfb5}
+html[data-mode="dark"] .eyebrow,
+html[data-mode="dark"] .award-focus-kicker,
+html[data-mode="dark"] .award-map .award-focus-kicker,
+html[data-mode="dark"] .personal-detail-card span,
+html[data-mode="dark"] .journal-number,
+html[data-mode="dark"] .skills-disclosure-action{color:var(--dark-highlight-soft)}
+html[data-mode="dark"] .stat strong,
+html[data-mode="dark"] .profile-stat strong,
+html[data-mode="dark"] .profile-stat-suffix,
+html[data-mode="dark"] .profile-stat-combo small,
+html[data-mode="dark"] #experience .standout-card .logo-row p.exp-role{color:var(--dark-highlight)}
+html[data-mode="dark"] .prompt,
+html[data-mode="dark"] .terminal-command-grid .key,
+html[data-mode="dark"] .terminal-command-grid .value.success,
+html[data-mode="dark"] .terminal-note .comment{color:var(--dark-highlight)}
+html[data-mode="dark"] .path{color:var(--muted)}

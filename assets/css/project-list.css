@@ -84,3 +84,22 @@ html[data-mode="dark"] #hf-assistant .hf-mascot{filter:drop-shadow(0 13px 11px r
 @keyframes hfBlushMotion{0%,100%{transform:translateX(-50%) translateY(-3px)}35%{transform:translateX(-50%) translateY(-7px) rotate(-2deg) scale(1.01)}70%{transform:translateX(-50%) translateY(-4px) rotate(1deg)}}
 @keyframes hfBlushCheeks{0%,100%{opacity:0}18%,76%{opacity:1}}
 @keyframes hfBlackHeart{0%{opacity:0;transform:translateY(10px) scale(.5) rotate(-10deg)}28%,72%{opacity:1;transform:translateY(-2px) scale(1.05) rotate(4deg)}100%{opacity:0;transform:translateY(-28px) scale(.88) rotate(10deg)}}
+
+/* Dark theme: mint text highlights instead of blue (light theme unchanged). */
+html[data-mode="dark"]{--dark-highlight:#8ee6c9;--dark-highlight-soft:#7fcfb5}
+html[data-mode="dark"] .eyebrow,
+html[data-mode="dark"] .award-focus-kicker,
+html[data-mode="dark"] .award-map .award-focus-kicker,
+html[data-mode="dark"] .personal-detail-card span,
+html[data-mode="dark"] .journal-number,
+html[data-mode="dark"] .skills-disclosure-action{color:var(--dark-highlight-soft)}
+html[data-mode="dark"] .stat strong,
+html[data-mode="dark"] .profile-stat strong,
+html[data-mode="dark"] .profile-stat-suffix,
+html[data-mode="dark"] .profile-stat-combo small,
+html[data-mode="dark"] #experience .standout-card .logo-row p.exp-role{color:var(--dark-highlight)}
+html[data-mode="dark"] .prompt,
+html[data-mode="dark"] .terminal-command-grid .key,
+html[data-mode="dark"] .terminal-command-grid .value.success,
+html[data-mode="dark"] .terminal-note .comment{color:var(--dark-highlight)}
+html[data-mode="dark"] .path{color:var(--muted)}
