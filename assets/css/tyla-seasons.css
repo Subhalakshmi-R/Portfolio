@@ -1,0 +1,84 @@
+/* Seasonal 3D particles behind Tyla. Loaded by assets/js/portfolio-assistant.js. */
+#hf-assistant .hf-stage{transform-style:preserve-3d}
+#hf-assistant .hf-mascot-shell{z-index:2}
+#hf-assistant .hf-season{position:absolute;inset:-6% -4% 4%;z-index:0;pointer-events:none;overflow:visible;transform-style:preserve-3d;perspective:420px}
+#hf-assistant .hf-sp{position:absolute;left:var(--x);top:0;width:var(--s);height:var(--s);display:block;transform-style:preserve-3d;will-change:transform,opacity;animation:var(--anim) var(--t) linear var(--d) infinite}
+#hf-assistant .hf-sp svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 2px 2px rgba(20,40,70,.18))}
+
+/* Winter: snowflakes drift down while spinning in 3D */
+#hf-assistant .hf-season-winter .hf-sp{--anim:hfSnow}
+#hf-assistant .hf-season-winter .hf-sp svg{filter:drop-shadow(0 0 3px rgba(255,255,255,.9)) drop-shadow(0 2px 2px rgba(40,90,150,.25))}
+@keyframes hfSnow{
+  0%{transform:translate3d(0,-14px,var(--z)) rotateX(0) rotateY(0) rotateZ(0);opacity:0}
+  12%{opacity:1}
+  50%{transform:translate3d(var(--dx),90px,var(--z)) rotateX(160deg) rotateY(200deg) rotateZ(90deg)}
+  88%{opacity:1}
+  100%{transform:translate3d(calc(var(--dx) * -.4),190px,var(--z)) rotateX(320deg) rotateY(400deg) rotateZ(180deg);opacity:0}
+}
+
+/* Spring: cherry-blossom petals flutter and tumble across */
+#hf-assistant .hf-season-spring .hf-sp{--anim:hfPetal}
+#hf-assistant .hf-season-spring .hf-sp-blossom{--s:16px}
+@keyframes hfPetal{
+  0%{transform:translate3d(-20px,-14px,var(--z)) rotate3d(1,.4,.2,0deg);opacity:0}
+  12%{opacity:1}
+  35%{transform:translate3d(calc(var(--dx) + 6px),60px,var(--z)) rotate3d(1,.4,.2,140deg)}
+  65%{transform:translate3d(calc(var(--dx) * -.5),120px,var(--z)) rotate3d(.3,1,.4,300deg)}
+  88%{opacity:1}
+  100%{transform:translate3d(24px,188px,var(--z)) rotate3d(1,.4,.2,460deg);opacity:0}
+}
+
+/* Summer: glossy bubbles float up and pop, sparkles twinkle */
+#hf-assistant .hf-season-summer .hf-sp{--anim:hfPop;top:auto;bottom:6%}
+#hf-assistant .hf-season-summer .hf-sp-bubble{border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0 12%,color-mix(in srgb,currentColor 55%,#fff) 30%,currentColor 72%,color-mix(in srgb,currentColor 70%,#000) 100%);box-shadow:inset -2px -3px 5px rgba(0,0,0,.18),0 4px 8px rgba(0,0,0,.12)}
+#hf-assistant .hf-season-summer .hf-sp-sparkle,#hf-assistant .hf-season-summer .hf-sp-sun{--anim:hfTwinkle;top:calc(var(--x) * .55);bottom:auto}
+@keyframes hfPop{
+  0%{transform:translate3d(0,0,var(--z)) scale(.4) rotateY(0);opacity:0}
+  12%{opacity:1}
+  70%{transform:translate3d(var(--dx),-120px,var(--z)) scale(1) rotateY(180deg);opacity:1}
+  80%{transform:translate3d(var(--dx),-132px,var(--z)) scale(1.45) rotateY(220deg);opacity:.5}
+  86%,100%{transform:translate3d(var(--dx),-136px,var(--z)) scale(1.8);opacity:0}
+}
+@keyframes hfTwinkle{
+  0%,100%{transform:translate3d(0,0,var(--z)) scale(0) rotateZ(0) rotateY(0);opacity:0}
+  30%{transform:translate3d(0,-6px,var(--z)) scale(1.1) rotateZ(60deg) rotateY(90deg);opacity:1}
+  60%{transform:translate3d(0,-10px,var(--z)) scale(.8) rotateZ(120deg) rotateY(180deg);opacity:.8}
+}
+
+/* Fall: maple leaves tumble down in 3D */
+#hf-assistant .hf-season-fall .hf-sp{--anim:hfLeaf;--s:17px}
+@keyframes hfLeaf{
+  0%{transform:translate3d(0,-16px,var(--z)) rotate3d(1,1,0,0deg) rotateZ(0);opacity:0}
+  12%{opacity:1}
+  30%{transform:translate3d(var(--dx),50px,var(--z)) rotate3d(1,1,0,140deg) rotateZ(40deg)}
+  60%{transform:translate3d(calc(var(--dx) * -1),112px,var(--z)) rotate3d(1,.2,.6,300deg) rotateZ(-30deg)}
+  88%{opacity:1}
+  100%{transform:translate3d(calc(var(--dx) * .5),186px,var(--z)) rotate3d(1,1,0,480deg) rotateZ(20deg);opacity:0}
+}
+
+/* Hide the particles with the mascot; keep them calm for reduced motion */
+#hf-assistant.hf-mascot-hidden .hf-season{display:none}
+@media(prefers-reduced-motion:reduce){
+  #hf-assistant .hf-sp{animation:none!important;opacity:.85;transform:translate3d(0,calc(var(--x) * 1.6),0)}
+}
+
+/* Season preview switch (vertical pill under the hide button) */
+#hf-assistant .hf-season-switch{position:absolute;z-index:12;left:7px;top:98px;display:flex;flex-direction:column;gap:3px;padding:4px;border:1px solid var(--hf-border);border-radius:999px;background:var(--hf-surface);box-shadow:0 7px 18px var(--hf-shadow);pointer-events:auto;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:opacity .18s ease,visibility .18s ease}
+#hf-assistant .hf-season-btn{width:22px;height:22px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:transparent;color:color-mix(in srgb,var(--hf-ink) 45%,transparent);cursor:pointer;transition:background .2s ease,color .2s ease,transform .2s ease}
+#hf-assistant .hf-season-btn svg{width:13px;height:13px;display:block}
+#hf-assistant .hf-season-btn:hover{transform:scale(1.12);color:var(--hf-ink)}
+#hf-assistant .hf-season-btn:focus-visible{outline:2px solid var(--hf-accent);outline-offset:1px}
+#hf-assistant .hf-season-btn[aria-checked="true"]{color:#fff}
+#hf-assistant .hf-season-btn-winter[aria-checked="true"]{background:#5aa9e6}
+#hf-assistant .hf-season-btn-spring[aria-checked="true"]{background:#f28bb0}
+#hf-assistant .hf-season-btn-summer[aria-checked="true"]{background:#f5a623}
+#hf-assistant .hf-season-btn-fall[aria-checked="true"]{background:#d4652a}
+#hf-assistant.hf-mascot-hidden .hf-season-switch,#hf-assistant.hf-chat-open .hf-season-switch{opacity:0;visibility:hidden;pointer-events:none}
+#hf-assistant.hf-season-pop .hf-mascot-shell{animation:hfSeasonPop .5s cubic-bezier(.3,1.5,.5,1)}
+@keyframes hfSeasonPop{0%{transform:translateX(-50%) translateY(-3px) scale(.9)}100%{transform:translateX(-50%) translateY(-3px) scale(1)}}
+@media(max-width:620px){
+  #hf-assistant .hf-season-switch{left:4px;top:84px;padding:3px;gap:2px}
+  #hf-assistant .hf-season-btn{width:19px;height:19px}
+  #hf-assistant .hf-season-btn svg{width:11px;height:11px}
+}
+@media(prefers-reduced-motion:reduce){#hf-assistant.hf-season-pop .hf-mascot-shell{animation:none}}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/tyla.mjs": {
+      "includeFiles": "EDIT_HERE/rag/portfolio-knowledge.json"
+    }
+  }
+}

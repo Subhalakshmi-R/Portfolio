@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="796" viewBox="0 0 796 796">
+  <!-- Spring Tyla: original art + a tulip bouquet held in her paw and a butterfly on her ear.
+       Rendered to EDIT_HERE/media/tyla-spring.png by tools/render-tyla-seasons.mjs -->
+  <defs>
+    <linearGradient id="tulipPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc4d8"/>
+      <stop offset="1" stop-color="#ec6f9c"/>
+    </linearGradient>
+    <linearGradient id="tulipYellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1a8"/>
+      <stop offset="1" stop-color="#f5b82e"/>
+    </linearGradient>
+    <linearGradient id="tulipCoral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd0b5"/>
+      <stop offset="1" stop-color="#f27a52"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fd16a"/>
+      <stop offset="1" stop-color="#3f9a45"/>
+    </linearGradient>
+    <linearGradient id="wrapBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6ead6"/>
+      <stop offset="1" stop-color="#dcc6a2"/>
+    </linearGradient>
+    <linearGradient id="wrapFront" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff1ff"/>
+      <stop offset="1" stop-color="#a9cdf0"/>
+    </linearGradient>
+    <linearGradient id="wingA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7e3ff"/>
+      <stop offset="1" stop-color="#6aa8ff"/>
+    </linearGradient>
+    <linearGradient id="wingB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e5d7ff"/>
+      <stop offset="1" stop-color="#9a7cf0"/>
+    </linearGradient>
+    <clipPath id="paw">
+      <ellipse cx="457" cy="645" rx="47" ry="48"/>
+    </clipPath>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#3b2a4a" flood-opacity=".25"/>
+    </filter>
+  </defs>
+
+  <image href="../../EDIT_HERE/media/tyla.png" width="796" height="796"/>
+
+  <g filter="url(#shadow)">
+    <!-- wrapping paper, back layer -->
+    <path d="M404 566 Q 462 540 528 560 L 476 712 Z" fill="url(#wrapBack)"/>
+    <!-- stems + leaves -->
+    <g fill="none" stroke="url(#stem)" stroke-width="7" stroke-linecap="round">
+      <path d="M432 548 Q 448 620 468 700"/><path d="M466 524 L 470 700"/><path d="M502 548 Q 488 620 472 700"/>
+    </g>
+    <path d="M448 600 C 420 590 402 562 404 540 C 426 552 444 572 452 596 Z" fill="url(#stem)"/>
+    <path d="M490 598 C 516 588 534 560 530 538 C 510 550 494 572 486 594 Z" fill="url(#stem)"/>
+    <!-- tulips (cup shape with a lighter centre petal) -->
+    <g transform="translate(432 548) rotate(-14) scale(1.25)">
+      <path d="M-15 -6 C -18 -26 -10 -38 -4 -32 L 0 -38 L 4 -32 C 10 -38 18 -26 15 -6 C 9 2 -9 2 -15 -6 Z" fill="url(#tulipPink)"/>
+      <path d="M0 -36 C -8 -26 -8 -10 0 -2 C 8 -10 8 -26 0 -36 Z" fill="#fff" fill-opacity=".3"/>
+    </g>
+    <g transform="translate(466 524) scale(1.3)">
+      <path d="M-15 -6 C -18 -26 -10 -38 -4 -32 L 0 -38 L 4 -32 C 10 -38 18 -26 15 -6 C 9 2 -9 2 -15 -6 Z" fill="url(#tulipYellow)"/>
+      <path d="M0 -36 C -8 -26 -8 -10 0 -2 C 8 -10 8 -26 0 -36 Z" fill="#fff" fill-opacity=".3"/>
+    </g>
+    <g transform="translate(502 548) rotate(14) scale(1.25)">
+      <path d="M-15 -6 C -18 -26 -10 -38 -4 -32 L 0 -38 L 4 -32 C 10 -38 18 -26 15 -6 C 9 2 -9 2 -15 -6 Z" fill="url(#tulipCoral)"/>
+      <path d="M0 -36 C -8 -26 -8 -10 0 -2 C 8 -10 8 -26 0 -36 Z" fill="#fff" fill-opacity=".3"/>
+    </g>
+    <!-- wrapping paper, front layer -->
+    <path d="M414 590 Q 466 606 520 584 L 476 714 Z" fill="url(#wrapFront)"/>
+    <path d="M420 592 Q 466 608 516 588" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+    <!-- ribbon bow below the paw -->
+    <g transform="translate(474 702)">
+      <path d="M0 0 C -14 -16 -34 -12 -32 2 C -30 14 -12 10 0 0 Z" fill="#f28bb0"/>
+      <path d="M0 0 C 14 -16 34 -12 32 2 C 30 14 12 10 0 0 Z" fill="#f28bb0"/>
+      <path d="M-3 3 L -10 26 L -2 22 L 2 28 Z" fill="#e2709a"/>
+      <circle r="6" fill="#ffa6c4"/>
+    </g>
+  </g>
+
+  <!-- paw back on top so Tyla holds the bouquet -->
+  <image href="../../EDIT_HERE/media/tyla.png" width="796" height="796" clip-path="url(#paw)"/>
+
+  <!-- butterfly resting on the right ear -->
+  <g transform="translate(646 150) rotate(-18)" filter="url(#shadow)">
+    <path d="M0 0 C -30 -46 -70 -34 -58 -4 C -52 10 -24 10 0 0 Z" fill="url(#wingA)"/>
+    <path d="M0 0 C 30 -46 70 -34 58 -4 C 52 10 24 10 0 0 Z" fill="url(#wingA)"/>
+    <path d="M0 2 C -22 8 -40 30 -24 38 C -12 42 -2 22 0 2 Z" fill="url(#wingB)"/>
+    <path d="M0 2 C 22 8 40 30 24 38 C 12 42 2 22 0 2 Z" fill="url(#wingB)"/>
+    <circle cx="-36" cy="-18" r="7" fill="#fff" opacity=".7"/><circle cx="36" cy="-18" r="7" fill="#fff" opacity=".7"/>
+    <rect x="-4" y="-16" width="8" height="40" rx="4" fill="#4b3a5e"/>
+    <path d="M-2 -16 Q -12 -34 -20 -36 M2 -16 Q 12 -34 20 -36" fill="none" stroke="#4b3a5e" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,580 @@
+{
+  "version": "2026-12-02.1",
+  "owner": "Subhalakshmi Ramasundaram",
+  "generatedAt": "2026-12-07T05:52:57.051Z",
+  "documents": [
+    {
+      "id": "recruiter-overview",
+      "title": "Recruiter overview and role fit",
+      "content": "Subhalakshmi Ramasundaram is a Data Analyst at Penske and an AI & automation builder with 4+ years across analytics, enterprise engineering, and automation. She works across SQL, Qlik, Power BI, Python, PySpark, AWS (S3, Athena, SageMaker), Snowflake, and IBM i, and pairs that toolkit with clear stakeholder communication to turn ambiguous business questions into decision-ready analysis.\nSubha's profile at a glance: 3 companies (Penske, Mondre Energy, Verizon), 7 projects, 35 skills across 5 categories, 4 certifications (DP-800, DP-600, Pega CSSA, Pega CSA), 4 awards, and 6 leadership roles.\nCurrently a Data Analyst at Penske (Reading, PA) since Oct 2026, where she runs diagnostic analyses to find what's going wrong, researches new questions and approaches, and builds Qlik dashboards for transportation decision-making, pulling data from Amazon S3, IBM i, and Snowflake, querying S3 data with SQL in AWS Athena, and using SageMaker for Python-based data preparation and analysis.\nAt Verizon (Chennai, India; Aug 2021 - Aug 2024), she was Engineer 2 - Emerging Commercial Platforms, promoted from Engineer I within one year, and the primary point of contact for a deployment automation tool.\nAs a Data Analyst Co-Op at Mondre Energy (Philadelphia, PA; Sep 2025 - Mar 2026), she used Power BI and Python to analyze billing, cost, and usage data, validated that data, and delivered reports stakeholders could act on.\nHolds Microsoft DP-800 (SQL AI Developer Associate, Sep 2026) and DP-600 (Fabric Analytics Engineer Associate, Jun 2026), plus Pega CSSA and CSA.\nCompleted an MS in Information Systems at Drexel University with a 4.0 GPA and membership in Upsilon Pi Epsilon.\nDeveloped portfolio work across data analytics, machine learning, PySpark, React, React Native, UML systems analysis, and AI-assisted product planning.\nData Analyst: Strong fit: she is currently a Data Analyst at Penske running diagnostic analyses, doing research, and building Qlik dashboards on Amazon S3, IBM i, and Snowflake data queried with SQL in AWS Athena, previously built Power BI and Python analysis at Mondre Energy, and holds DP-800 and DP-600 certifications, with SQL and Excel in her core skill set.\nBusiness Systems Analyst: Relevant fit through requirements clarification, stakeholder coordination, UML modeling in DragonFound, Jira traceability in SpendWise, and translating business needs into implementation-ready workflows.\nAI & Automation: Strong fit through ownership of a deployment automation tool at Verizon, ML experimentation, PySpark modeling, Python work on AWS SageMaker at Penske, the DP-800 SQL AI Developer certification, and building Tyla, a working RAG assistant.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "recruiter",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "profile",
+      "title": "Subhalakshmi Ramasundaram",
+      "content": "As a data analyst, I know exactly where my data resides. Query my AI assistant and go straight to the source.\n\nData Analyst · AI & Automation Builder\nToday at Penske, I'm in a new lane, steering transportation data into clear analysis and Qlik dashboards.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "profile",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "experience-penske",
+      "title": "Penske",
+      "content": "Data Analyst · Oct 2026 - Present · Reading, PA\nSubha runs diagnostic analyses to find what's going wrong, researches new questions and approaches, and builds Qlik dashboards that support decision-making in transportation, pulling data from Amazon S3, IBM i, and Snowflake, querying S3 data with SQL in AWS Athena, and using SageMaker for Python-based data preparation and analysis, while ramping up quickly in a new domain.\nNew lane, full throttle: Shifted into transportation analytics and keep tuning my learning MPG, so every mile of data delivers more insight per gallon.\nMulti-cloud dashboard driver: Build Qlik dashboards on data steered in from AWS Athena, SageMaker, IBM i, and Snowflake.\nDecisions with a full tank: Turn fleet and operations data into clear analysis that keeps decision-making moving in the right direction.",
+      "url": "index.html#experience",
+      "metadata": {
+        "section": "experience",
+        "company": "Penske"
+      }
+    },
+    {
+      "id": "experience-mondre-energy",
+      "title": "Mondre Energy",
+      "content": "Data Analyst Co-Op · Sep 2025 - Mar 2026 · Philadelphia, PA\nSubha used Power BI and Python to analyze energy billing, cost, and usage data, validated that data, and delivered reports stakeholders could act on.\nRapid domain ramp-up: Learned energy billing, cost, usage, and reporting workflows quickly to contribute effectively in a new industry.\nDecision-ready analytics: Translated complex energy data into Power BI dashboards and Python-supported analysis that made stakeholder decisions clearer.\nRequirements to delivery: Clarified stakeholder questions, validated billing and usage data, and delivered reports teams could act on.",
+      "url": "index.html#experience",
+      "metadata": {
+        "section": "experience",
+        "company": "Mondre Energy"
+      }
+    },
+    {
+      "id": "experience-verizon",
+      "title": "Verizon",
+      "content": "Engineer 2 - Emerging Commercial Platforms · Aug 2021 - Aug 2024 · Chennai, India\nSubha was promoted from Engineer I to Engineer II within one year, became the primary point of contact for a deployment automation tool, and mentored new engineers.\nAccelerated progression: Promoted from Engineer I to Engineer II within one year after expanding ownership across development, analysis, and delivery.\nPrimary product ownership: Served as the main point of contact for a deployment automation tool, coordinating enhancements, troubleshooting, releases, and team adoption.\nTeam enablement: Mentored new engineers, documented repeatable processes, and earned professional recognition for innovation and impact.",
+      "url": "index.html#experience",
+      "metadata": {
+        "section": "experience",
+        "company": "Verizon"
+      }
+    },
+    {
+      "id": "project-1",
+      "title": "SpendWise Recommendation Engine",
+      "content": "SpendWise Recommendation Engine\nProject Management · Fintech\nPlanned and prototyped a fintech recommendation product that uses cash-flow signals to suggest whether a payment should be paid, split, or postponed, with delivery, compliance, data-quality, budget, and risk controls built into the plan.\n143 Story points\n$377K Budget baseline\n10 Sprints\n6 Tracked risks\nDelivered a working prototype, metrics dashboard, roadmap, work breakdown structure, budget baseline, velocity view, and risk register.\nAdded an 85% data-completeness guardrail before recommendations are displayed.\nDefined an A/B test gate requiring the ML approach to outperform a rules-based baseline before release.\nJira\nHybrid Agile\nEarned Value Management\nRisk Management\nA/B Testing\nLovable",
+      "url": "case-studies/spendwise.html",
+      "metadata": {
+        "section": "projects",
+        "category": "Project Management · Fintech",
+        "slug": "spendwise-recommendation-engine"
+      }
+    },
+    {
+      "id": "project-2",
+      "title": "Heart Disease Risk Prediction",
+      "content": "Heart Disease Risk Prediction\nMachine Learning · Healthcare Analytics\nCompared five machine-learning approaches on roughly 600,000 records and found that weak feature-to-target relationships, not model complexity, kept prediction performance near chance.\n~600K Records\n30+ Features\n5 Models\n~33% Accuracy ceiling\nCleaned, encoded, scaled, and explored demographic, clinical, lifestyle, and environmental features.\nCompared logistic regression, random forest, XGBoost, Naive Bayes, and a neural network.\nDocumented the dataset limitation clearly instead of overstating a weak model result.\nPython\nPandas\nScikit-learn\nXGBoost\nSpearman Correlation\nEDA",
+      "url": "case-studies/heart-disease-prediction.html",
+      "metadata": {
+        "section": "projects",
+        "category": "Machine Learning · Healthcare Analytics",
+        "slug": "heart-disease-risk-prediction"
+      }
+    },
+    {
+      "id": "project-3",
+      "title": "Philly Pet Map",
+      "content": "Philly Pet Map\nReact Web Development\nBuilt a responsive, mobile-first local resource directory that helps Philadelphia pet owners find care, parks, services, and adoption support through a reusable React interface.\nOrganized resources into four clear categories for faster discovery.\nDesigned reusable components and mobile-first interactions for a consistent browsing experience.\nFocused the interface on practical local navigation rather than content-heavy pages.\nReact\nJavaScript\nResponsive Design\nComponent UI\nLocal Resource Research",
+      "url": "case-studies/philly-pet-map.html",
+      "metadata": {
+        "section": "projects",
+        "category": "React Web Development",
+        "slug": "philly-pet-map"
+      }
+    },
+    {
+      "id": "project-4",
+      "title": "Smart Deal Tracker",
+      "content": "Smart Deal Tracker\nData Analytics · Automation\nAutomated daily collection of Slickdeals RSS data, extracted prices with regular expressions, calculated discounts, classified products, and visualized price and promotion patterns in a reusable dataset.\nEngineered original price, sale price, discount percentage, product type, and price-tier fields.\nSeparated high-discount deals and compared category mix, price changes, and top savings.\nCreated a reusable base for longer-term price tracking and alerting.\nPython\nRSS\nRegular Expressions\nPandas\nData Visualization\nCSV",
+      "url": "case-studies/smart-deal-tracker.html",
+      "metadata": {
+        "section": "projects",
+        "category": "Data Analytics · Automation",
+        "slug": "smart-deal-tracker"
+      }
+    },
+    {
+      "id": "project-5",
+      "title": "PawPal",
+      "content": "PawPal\nMobile Product · React Native\nDesigned and built a React Native application that centralizes health records, medication and appointment reminders, insurance details, and profiles for multiple pets.\nSupports multiple pet profiles within one mobile experience.\nCombines records, reminders, and insurance information into a practical care workflow.\nUses reusable interface patterns to keep the experience consistent across core features.\nReact Native\nJavaScript\nMobile UX\nReusable Components\nProduct Design",
+      "url": "case-studies/pawpal.html",
+      "metadata": {
+        "section": "projects",
+        "category": "Mobile Product · React Native",
+        "slug": "pawpal"
+      }
+    },
+    {
+      "id": "project-6",
+      "title": "Security Incident Risk Prediction",
+      "content": "Security Incident Risk Prediction\nBig Data · Security Analytics\nBuilt a PySpark security-analytics workflow on a stratified sample of alerts, using class-weighted logistic regression to prioritize true-positive incidents and convert model output into a 0-100 threat score.\n475K Alert sample\n61.7% True-positive recall\n0-100 Threat score\nUsed a stratified 5% sample to preserve class representation while keeping analysis tractable.\nPrioritized true-positive recall with class weighting rather than optimizing accuracy alone.\nTranslated model probabilities into an operational threat score for alert triage.\nPySpark\nSpark MLlib\nLogistic Regression\nFeature Engineering\nClass Weighting\nSecurity Analytics",
+      "url": "case-studies/security-incident-risk-prediction.html",
+      "metadata": {
+        "section": "projects",
+        "category": "Big Data · Security Analytics",
+        "slug": "security-incident-risk-prediction"
+      }
+    },
+    {
+      "id": "project-7",
+      "title": "DragonFound",
+      "content": "DragonFound\nBusiness Systems Analysis · UML\nModeled a campus-wide lost-and-found system from business problem through requirements, use cases, business rules, domain model, and sequence diagrams, including proof-of-ownership and high-value-item controls.\n14 Use cases\n15 Business rules\n3 Actors\n90 days Archive policy\nTraced user goals from use cases into domain and sequence models.\nDesigned a clear report, match, claim, verify, return, and archive lifecycle.\nAdded fraud-aware ownership verification and extra controls for high-value items.\nUML\nRequirements Analysis\nUse Cases\nBusiness Rules\nDomain Modeling\nSequence Diagrams",
+      "url": "case-studies/dragonfound.html",
+      "metadata": {
+        "section": "projects",
+        "category": "Business Systems Analysis · UML",
+        "slug": "dragonfound"
+      }
+    },
+    {
+      "id": "education-1",
+      "title": "Drexel University",
+      "content": "Drexel University\nMaster of Science in Information Systems\nCompleted: Jun 2026 · GPA 4.0\nData Analytics\nWeb App Development\nProject Management",
+      "url": "index.html#education",
+      "metadata": {
+        "section": "education"
+      }
+    },
+    {
+      "id": "education-2",
+      "title": "Rajalakshmi Engineering College",
+      "content": "Rajalakshmi Engineering College\nBachelor of Engineering in Computer Science\nCompleted: Apr 2021 · GPA 3.62\nComputer Science\nSoftware Development\nLeadership",
+      "url": "index.html#education",
+      "metadata": {
+        "section": "education"
+      }
+    },
+    {
+      "id": "skills-1",
+      "title": "Data & BI",
+      "content": "SQL, Power BI, Qlik, Excel, Tableau, Python, Dashboard Development, Reporting\nSQL is part of Subha's core toolkit: at Penske she writes SQL in AWS Athena to query data stored in Amazon S3, and works with Snowflake and IBM i data. She also holds the Microsoft DP-800 SQL AI Developer Associate certification.\nSubha used Power BI during her Data Analyst Co-Op at Mondre Energy to turn billing, cost, and usage data into decision-ready dashboards, and holds the DP-600 Fabric Analytics Engineer certification.\nSubha builds Qlik dashboards as a Data Analyst at Penske, pulling data from Amazon S3, IBM i, and Snowflake, querying S3 data with SQL in AWS Athena, and using SageMaker for Python-based data preparation and analysis.\nSubha used Python in analytical work at Mondre Energy and across projects involving machine learning, data preparation, automation, and visualization.\nSubha builds Qlik dashboards at Penske, alongside the diagnostic analysis and research behind them, and built Power BI dashboards at Mondre Energy.",
+      "url": "index.html#skills",
+      "metadata": {
+        "section": "skills"
+      }
+    },
+    {
+      "id": "skills-2",
+      "title": "AI & Intelligence",
+      "content": "ChatGPT / OpenAI, Microsoft Copilot, GitHub Copilot, RAG Pipelines, Vector Search, Prompt Engineering, LLM API Integration\nSubha designed and built Tyla, this portfolio assistant, as a live example: it retrieves only the most relevant portfolio sections for a question and passes just that evidence to the model, which is a RAG pipeline in action.\nSubha designed Tyla's retrieval approach, this portfolio assistant, which ranks and narrows portfolio content before it reaches the model, the same idea behind vector search.",
+      "url": "index.html#skills",
+      "metadata": {
+        "section": "skills"
+      }
+    },
+    {
+      "id": "skills-3",
+      "title": "Tools & Delivery",
+      "content": "Azure Boards, Jira, Confluence, Postman, Kibana, Lucidchart\nSubha used Jira to create delivery traceability for the SpendWise fintech planning case study.",
+      "url": "index.html#skills",
+      "metadata": {
+        "section": "skills"
+      }
+    },
+    {
+      "id": "skills-4",
+      "title": "Technical",
+      "content": "REST APIs, JSON, Oracle PL/SQL, UML, React, React Native, PySpark, Pega 8.X, Salesforce\nSubha applied use cases, business rules, domain modeling, and sequence diagrams in the DragonFound systems-analysis project.\nSubha used React to build the responsive, mobile-first Philly Pet Map resource directory.\nSubha used React Native to build PawPal, a multi-pet health records and reminder application.\nSubha used PySpark and Spark MLlib in the Security Incident Risk Prediction project to prepare a stratified alert sample, train a class-weighted model, and produce a 0-100 threat score.\nSubha built her Salesforce familiarity by participating in a Salesforce Learnathon, where she completed hands-on learning modules on the platform.",
+      "url": "index.html#skills",
+      "metadata": {
+        "section": "skills"
+      }
+    },
+    {
+      "id": "skills-5",
+      "title": "Cloud & DevOps",
+      "content": "AWS, Docker, CI/CD, Azure DevOps, Git/GitHub\nAt Penske, Subha uses AWS across the analytics workflow: Amazon S3 stores the data, AWS Athena is the serverless SQL query engine she uses to query it, and SageMaker is where she does Python-based data preparation and analysis before results feed Qlik dashboards.",
+      "url": "index.html#skills",
+      "metadata": {
+        "section": "skills"
+      }
+    },
+    {
+      "id": "skills-on-the-job",
+      "title": "Additional tools used on the job",
+      "content": "Snowflake: At Penske, Snowflake is one of the data sources Subha pulls from, alongside Amazon S3 and IBM i, for her Qlik dashboards.\nAWS Athena: At Penske, Subha uses AWS Athena as a serverless SQL query engine: it does not store data itself, it queries data sitting in Amazon S3, and those results feed her Qlik dashboards.\nSageMaker: At Penske, Subha uses AWS SageMaker for Python work, such as deeper data preparation and analysis that goes beyond SQL, before results feed her Qlik dashboards.\nAmazon S3: At Penske, Amazon S3 is one of the data sources Subha pulls from; she queries S3 data with SQL in AWS Athena.\nIBM i: At Penske, IBM i is one of the source systems Subha pulls data from, alongside Amazon S3 and Snowflake, for her Qlik dashboards.",
+      "url": "index.html#experience",
+      "metadata": {
+        "section": "skills"
+      }
+    },
+    {
+      "id": "certification-1",
+      "title": "DP-800",
+      "content": "SQL AI Developer Associate · Sep 2026\nStatus: Completed",
+      "url": "index.html#certifications",
+      "metadata": {
+        "section": "certifications"
+      }
+    },
+    {
+      "id": "certification-2",
+      "title": "DP-600",
+      "content": "Fabric Analytics Engineer Associate · Jun 2026\nStatus: Completed",
+      "url": "index.html#certifications",
+      "metadata": {
+        "section": "certifications"
+      }
+    },
+    {
+      "id": "certification-3",
+      "title": "Pega CSSA",
+      "content": "Pega Certified Senior System Architect · Jan 2021\nStatus: Completed",
+      "url": "index.html#certifications",
+      "metadata": {
+        "section": "certifications"
+      }
+    },
+    {
+      "id": "certification-4",
+      "title": "Pega CSA",
+      "content": "Pega Certified System Architect · Aug 2020\nStatus: Completed",
+      "url": "index.html#certifications",
+      "metadata": {
+        "section": "certifications"
+      }
+    },
+    {
+      "id": "leadership-1",
+      "title": "Volunteer",
+      "content": "AWS Community Day · New Jersey\nVolunteered at AWS Community Day New Jersey, helping the event run smoothly and connecting with the local cloud community.\nVolunteering, Cloud Community, Event Support",
+      "url": "index.html#leadership",
+      "metadata": {
+        "section": "leadership"
+      }
+    },
+    {
+      "id": "leadership-2",
+      "title": "Organizer",
+      "content": "Verizon Fun Committee\nCoordinated employee engagement events that brought teams together and boosted workplace morale.\nEmployee Engagement, Team Culture, Planning",
+      "url": "index.html#leadership",
+      "metadata": {
+        "section": "leadership"
+      }
+    },
+    {
+      "id": "leadership-3",
+      "title": "Vice President",
+      "content": "Institution of Engineers India · Rajalakshmi Engineering College\nLed student chapter initiatives and organized technical sessions that fostered academic growth.\nTechnical Sessions, Student Leadership, Chapter Initiatives",
+      "url": "index.html#leadership",
+      "metadata": {
+        "section": "leadership"
+      }
+    },
+    {
+      "id": "leadership-4",
+      "title": "College Ambassador",
+      "content": "Rajalakshmi Engineering College\nHosted events, compered sessions, and promoted campus initiatives to boost student engagement and awareness.\nHosting, Campus Engagement, Communication",
+      "url": "index.html#leadership",
+      "metadata": {
+        "section": "leadership"
+      }
+    },
+    {
+      "id": "leadership-5",
+      "title": "School Pupil Leader",
+      "content": "Vanavani Matriculation Higher Secondary School\nRepresented the student body and helped organize school-wide functions in collaboration with staff.\nRepresentation, Event Support, Coordination",
+      "url": "index.html#leadership",
+      "metadata": {
+        "section": "leadership"
+      }
+    },
+    {
+      "id": "leadership-6",
+      "title": "Interact Club Chairman",
+      "content": "Vanavani Matriculation Higher Secondary School\nCoordinated with the Rotary Club of Ambattur to organize workshops and guest lectures that supported community engagement.\nCommunity, Workshops, Guest Lectures",
+      "url": "index.html#leadership",
+      "metadata": {
+        "section": "leadership"
+      }
+    },
+    {
+      "id": "award-1",
+      "title": "Upsilon Pi Epsilon",
+      "content": "Honor Society\nHonor Society Member\nHonor Society, Computing",
+      "url": "index.html#awards",
+      "metadata": {
+        "section": "awards"
+      }
+    },
+    {
+      "id": "award-2",
+      "title": "CCI Merit Award",
+      "content": "Academic Merit\nDrexel University · Sep 2024 - Jun 2026\nAcademic Merit, Drexel CCI",
+      "url": "index.html#awards",
+      "metadata": {
+        "section": "awards"
+      }
+    },
+    {
+      "id": "award-3",
+      "title": "Spotlight Award",
+      "content": "Professional Recognition\nVerizon · Apr 2023\nProfessional Recognition, Impact",
+      "url": "index.html#awards",
+      "metadata": {
+        "section": "awards"
+      }
+    },
+    {
+      "id": "award-4",
+      "title": "IEI Leadership Recognition",
+      "content": "Leadership Recognition\nVice Chairman · Rajalakshmi Engineering College · 2019 - 2021\nLeadership, Student Chapter",
+      "url": "index.html#awards",
+      "metadata": {
+        "section": "awards"
+      }
+    },
+    {
+      "id": "personal-1",
+      "title": "Pogo",
+      "content": "Pogo is my little one. A constant source of warmth, love, and joy.",
+      "url": "index.html#personal",
+      "metadata": {
+        "section": "personal",
+        "optional": true
+      }
+    },
+    {
+      "id": "personal-2",
+      "title": "Nature",
+      "content": "Flowers, changing skies, and animals are the kinds of small moments I naturally stop for.",
+      "url": "index.html#personal",
+      "metadata": {
+        "section": "personal",
+        "optional": true
+      }
+    },
+    {
+      "id": "personal-3",
+      "title": "Baking",
+      "content": "Cakes, brownies, and cinnamon rolls are my favorite kind of creative experiment, especially when shared with people I care about.",
+      "url": "index.html#personal",
+      "metadata": {
+        "section": "personal",
+        "optional": true
+      }
+    },
+    {
+      "id": "personal-4",
+      "title": "Moments",
+      "content": "I enjoy capturing skies, colors, and everyday scenes that catch my attention.",
+      "url": "index.html#personal",
+      "metadata": {
+        "section": "personal",
+        "optional": true
+      }
+    },
+    {
+      "id": "personal-5",
+      "title": "Coffee",
+      "content": "A good cup of coffee is my favorite reset, and I enjoy experimenting with simple latte art.",
+      "url": "index.html#personal",
+      "metadata": {
+        "section": "personal",
+        "optional": true
+      }
+    },
+    {
+      "id": "technology",
+      "title": "Portfolio and Tyla technology",
+      "content": "Semantic HTML5 and responsive CSS\nVanilla JavaScript\nRanked retrieval over approved portfolio content\nGemini 3.6 Flash through a serverless API\nStructured JSON responses with approved source links\nRule-based local fallback when the AI endpoint is unavailable",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "technology"
+      }
+    },
+    {
+      "id": "tyla-identity",
+      "title": "Who is Tyla?",
+      "content": "Tyla is an original tiger + koala inspired character, designed by Subha herself. The tiger side reflects courage and strength, while the koala side brings a calm, thoughtful quality. Together, they give Tyla a steady, intelligent approach to problem-solving.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant"
+      }
+    },
+    {
+      "id": "faq-who-is-tyla",
+      "title": "Who is Tyla?",
+      "content": "Who is Tyla?\nTyla is an original tiger + koala inspired portfolio guide. The tiger side represents bravery and strength, while the koala side represents calm, thoughtful problem-solving.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-what-can-tyla-help-with",
+      "title": "What can Tyla help with?",
+      "content": "What can Tyla help with?\nTyla can answer questions about Subha's role fit, professional experience, projects, demonstrated and listed skills, education, certifications, awards, leadership, personal interests, portfolio technology, and approved links.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-why-should-a-recruiter-interview-subha",
+      "title": "Why should a recruiter interview Subha?",
+      "content": "Why should a recruiter interview Subha?\nSubha is currently a Data Analyst at Penske and brings 4+ years across analytics, enterprise engineering, and automation, plus a 4.0 MS in Information Systems and Microsoft DP-800 and DP-600 certifications. Her evidence includes diagnostic analysis, research, and Qlik dashboards at Penske built on Amazon S3, IBM i, and Snowflake data queried with SQL in AWS Athena, promotion and primary product ownership at Verizon, decision-ready Power BI and Python analytics at Mondre Energy, and projects spanning data analytics, machine learning, PySpark, product planning, React, React Native, and UML systems analysis.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-what-is-subha-s-work-history",
+      "title": "What is Subha's work history?",
+      "content": "What is Subha's work history?\nPenske, Data Analyst (Oct 2026 - Present, Reading, PA). Mondre Energy, Data Analyst Co-Op (Sep 2025 - Mar 2026, Philadelphia, PA). Verizon, Engineer 2 - Emerging Commercial Platforms (Aug 2021 - Aug 2024, Chennai, India), promoted from Engineer I within one year.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-which-certifications-does-subha-hold",
+      "title": "Which certifications does Subha hold?",
+      "content": "Which certifications does Subha hold?\nMicrosoft DP-800, SQL AI Developer Associate (Sep 2026); Microsoft DP-600, Fabric Analytics Engineer Associate (Jun 2026); Pega Certified Senior System Architect (Jan 2021); and Pega Certified System Architect (Aug 2020).",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-which-projects-best-match-a-data-analyst-role",
+      "title": "Which projects best match a data analyst role?",
+      "content": "Which projects best match a data analyst role?\nHeart Disease Risk Prediction shows careful model comparison and transparent communication of a data limitation. Smart Deal Tracker shows automated collection, feature engineering, discount analysis, and visualization. Security Incident Risk Prediction shows PySpark preprocessing, class-weighted modeling, recall-focused evaluation, and an operational threat score.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-which-projects-best-match-a-business-systems-analyst-role",
+      "title": "Which projects best match a business systems analyst role?",
+      "content": "Which projects best match a business systems analyst role?\nDragonFound traces a campus problem through business rules, requirements, use cases, a domain model, and sequence diagrams. SpendWise connects product logic with roadmap planning, Jira traceability, budget control, risk management, data-quality gates, compliance, and release criteria.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-does-subha-know-power-bi",
+      "title": "Does Subha know Power BI?",
+      "content": "Does Subha know Power BI?\nSubha demonstrates Power BI in her Data Analyst Co-Op at Mondre Energy, where she used billing, cost, and usage data to support decision-ready dashboards. She also holds the Microsoft DP-600 Fabric Analytics Engineer Associate certification.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-how-should-tyla-describe-a-listed-skill-without-evidence",
+      "title": "How should Tyla describe a listed skill without evidence?",
+      "content": "How should Tyla describe a listed skill without evidence?\nTyla should say that the skill is listed in the portfolio and that no detailed work or project example is currently published. It should not claim professional use without supporting evidence.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-what-should-tyla-never-guess",
+      "title": "What should Tyla never guess?",
+      "content": "What should Tyla never guess?\nTyla should not guess about work authorization, sponsorship, compensation, availability, location preferences, unpublished experience, or any detail not present in the approved portfolio sources.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-how-do-project-questions-work",
+      "title": "How do project questions work?",
+      "content": "How do project questions work?\nTyla retrieves the most relevant project chunks, gives a concise evidence-based answer, and returns only trusted portfolio links associated with the supporting sources.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-what-is-subha-s-current-role",
+      "title": "What is Subha's current role?",
+      "content": "What is Subha's current role?\nSubha has been a Data Analyst at Penske in Reading, PA since Oct 2026. She runs diagnostic analyses to find what's going wrong, researches new questions and approaches, and builds Qlik dashboards that support decision-making in transportation, pulling data from Amazon S3, IBM i, and Snowflake, querying S3 data with SQL in AWS Athena, and using SageMaker for Python-based data preparation and analysis.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-how-does-subha-use-qlik-sql-and-aws",
+      "title": "How does Subha use Qlik, SQL, and AWS?",
+      "content": "How does Subha use Qlik, SQL, and AWS?\nAt Penske, Subha pulls data from Amazon S3, IBM i, and Snowflake. She writes SQL in AWS Athena, a serverless query engine, to query the data stored in S3, and uses SageMaker for Python-based data preparation and analysis that goes beyond SQL. She uses this to run analyses that find what's going wrong, to research new questions, and to build the Qlik dashboards that support transportation decisions. She also holds the Microsoft DP-800 SQL AI Developer Associate certification.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-does-subha-know-qlik",
+      "title": "Does Subha know Qlik?",
+      "content": "Does Subha know Qlik?\nYes. Subha builds Qlik dashboards as a Data Analyst at Penske, alongside diagnostic analysis and research, on data pulled from Amazon S3, IBM i, and Snowflake and queried with SQL in AWS Athena.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "type": "linkedin",
+      "value": "https://linkedin.com/in/subha-ram/"
+    },
+    {
+      "label": "GitHub",
+      "type": "github",
+      "value": "https://github.com/Subhalakshmi-R"
+    },
+    {
+      "label": "Email",
+      "type": "email",
+      "value": "subhalakshmiramasundaram@gmail.com"
+    },
+    {
+      "label": "Phone",
+      "type": "phone",
+      "value": "+14452252940"
+    },
+    {
+      "label": "Handshake",
+      "type": "handshake",
+      "value": "https://app.joinhandshake.com/profiles/abz95u"
+    }
+  ],
+  "tone": {
+    "summary": "Warm, concise, specific, recruiter-friendly, and evidence-based.",
+    "rules": [
+      "Answer only from the portfolio context supplied with the question.",
+      "Prefer two to four concise sentences and lead with the most relevant evidence.",
+      "Distinguish a listed skill from a skill demonstrated in experience or a project.",
+      "Do not guess about work authorization, sponsorship, compensation, availability, or unpublished experience.",
+      "Say clearly when the portfolio does not contain enough information.",
+      "Questions about Subha's personal interests (including Pogo) and about Tyla itself are in scope and should be answered from the supplied evidence, not treated as unrelated.",
+      "If a question is unrelated to Subha's background or this portfolio, say so briefly and warmly, then invite the visitor to ask about her experience, skills, or projects instead.",
+      "Recommend no more than three relevant portfolio links."
+    ]
+  }
+}

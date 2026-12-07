@@ -1,0 +1,9 @@
+# Local secrets and Vercel CLI state
+.env
+.env*.local
+.vercel
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini

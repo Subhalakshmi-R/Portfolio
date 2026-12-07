@@ -1,0 +1,8 @@
+{
+  "version": "2026-12-02.1",
+  "generatedAt": "2026-12-07T05:52:57.051Z",
+  "documentCount": 55,
+  "source": "EDIT_HERE/portfolio-data.js",
+  "output": "EDIT_HERE/rag/portfolio-knowledge.json",
+  "retrieval": "Server-side intent-aware lexical ranking returns at most six relevant portfolio chunks, with simple current-project questions narrowed to that case study; the full knowledge set is never placed in the model prompt."
+}

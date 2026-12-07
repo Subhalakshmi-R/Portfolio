@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="940" viewBox="0 0 796 940">
+  <!-- Fall Tyla: original art + a big umbrella held over her head and ears.
+       The canvas is 144px taller than tyla.png to make room for the canopy; Tyla is shifted down by 144px.
+       Rendered to EDIT_HERE/media/tyla-fall.png by tools/render-tyla-seasons.mjs -->
+  <defs>
+    <linearGradient id="canopy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f08a4b"/>
+      <stop offset="1" stop-color="#c0511f"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset="1" stop-color="#e3a13a"/>
+    </linearGradient>
+    <radialGradient id="gloss" cx=".35" cy=".2" r=".75">
+      <stop offset="0" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".18"/>
+    </radialGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a3b"/>
+      <stop offset=".5" stop-color="#6b4129"/>
+      <stop offset="1" stop-color="#4a2a18"/>
+    </linearGradient>
+    <clipPath id="paw">
+      <ellipse cx="457" cy="789" rx="47" ry="48"/>
+    </clipPath>
+    <filter id="shadow" x="-10%" y="-20%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4a1f08" flood-opacity=".28"/>
+    </filter>
+  </defs>
+
+  <!-- behind Tyla: canopy + shaft -->
+  <g filter="url(#shadow)">
+    <line x1="398" y1="250" x2="465" y2="789" stroke="url(#wood)" stroke-width="13" stroke-linecap="round"/>
+    <!-- 6-panel canopy, 680px wide so it spans both ears -->
+    <g transform="translate(398 250)">
+      <path d="M-340 0 C -340 -150 -190 -208 0 -212 C 190 -208 340 -150 340 0 Q 312 -28 283 0 Q 255 -28 227 0 Q 198 -28 170 0 Q 142 -28 113 0 Q 85 -28 57 0 Q 28 -28 0 0 Q -28 -28 -57 0 Q -85 -28 -113 0 Q -142 -28 -170 0 Q -198 -28 -227 0 Q -255 -28 -283 0 Q -312 -28 -340 0 Z" fill="url(#canopy)"/>
+      <path d="M0 -212 C -90 -190 -190 -120 -227 0 Q -198 -28 -170 0 Q -142 -28 -113 0 C -90 -120 -45 -190 0 -212 Z" fill="url(#panel)"/>
+      <path d="M0 -212 C 45 -190 90 -120 113 0 Q 85 -28 57 0 Q 28 -28 0 0 Q 0 -110 0 -212 Z" fill="url(#panel)"/>
+      <path d="M0 -212 C 190 -208 340 -150 340 0 Q 312 -28 283 0 Q 255 -28 227 0 C 190 -120 90 -190 0 -212 Z" fill="url(#panel)"/>
+      <path d="M-340 0 C -340 -150 -190 -208 0 -212 C 190 -208 340 -150 340 0 Q 312 -28 283 0 Q 255 -28 227 0 Q 198 -28 170 0 Q 142 -28 113 0 Q 85 -28 57 0 Q 28 -28 0 0 Q -28 -28 -57 0 Q -85 -28 -113 0 Q -142 -28 -170 0 Q -198 -28 -227 0 Q -255 -28 -283 0 Q -312 -28 -340 0 Z" fill="url(#gloss)"/>
+      <g fill="none" stroke="#7a2f10" stroke-opacity=".3" stroke-width="3">
+        <path d="M0 -212 C -90 -190 -190 -120 -227 0"/><path d="M0 -212 C -45 -190 -90 -120 -113 0"/><path d="M0 -212 L 0 0"/><path d="M0 -212 C 45 -190 90 -120 113 0"/><path d="M0 -212 C 90 -190 190 -120 227 0"/>
+      </g>
+      <g fill="#4a2a18"><circle cx="-340" cy="2" r="6"/><circle cx="-227" cy="2" r="6"/><circle cx="-113" cy="2" r="6"/><circle cx="113" cy="2" r="6"/><circle cx="227" cy="2" r="6"/><circle cx="340" cy="2" r="6"/></g>
+      <rect x="-7" y="-240" width="14" height="32" rx="7" fill="#4a2a18"/>
+    </g>
+  </g>
+
+  <image href="../../EDIT_HERE/media/tyla.png" y="144" width="796" height="796"/>
+
+  <!-- in front: shaft over the arm + J handle under the paw -->
+  <line x1="448" y1="652" x2="463" y2="772" stroke="url(#wood)" stroke-width="13" stroke-linecap="round"/>
+  <path d="M466 784 L 458 834 Q 452 868 424 864 Q 404 858 410 838" fill="none" stroke="url(#wood)" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- paw back on top so Tyla grips the handle -->
+  <image href="../../EDIT_HERE/media/tyla.png" y="144" width="796" height="796" clip-path="url(#paw)"/>
+</svg>
