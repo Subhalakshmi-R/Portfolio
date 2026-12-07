@@ -2,6 +2,18 @@
   "use strict";
 
   const data = window.PORTFOLIO || {};
+
+  // A refresh always starts at the top: drop any #section left in the address by a nav click and
+  // stop the browser restoring an old scroll spot (sections are built by JS, so it lands oddly).
+  // Arriving from another page with a #section link (e.g. "Back to projects") still jumps there.
+  const navEntry = performance.getEntriesByType?.("navigation")?.[0];
+  if (navEntry?.type === "reload") {
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+    const toTop = () => window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    toTop();
+    window.addEventListener("load", toTop, { once: true });
+  }
   const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
   const mobileMenu = document.getElementById("mobileMenu");
   const navLinks = document.getElementById("navLinks");

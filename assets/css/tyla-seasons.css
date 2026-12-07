@@ -157,3 +157,7 @@
   30%{transform:translate3d(0,-6px,0) scale(1.1) rotate(60deg);opacity:1}
   60%{transform:translate3d(0,-10px,0) scale(.8) rotate(120deg);opacity:.8}
 }
+
+/* Minimized Tyla: the + button sits just left of "Ask Tyla" (JS measures where that button is), on every page and screen size */
+#hf-assistant.hf-mascot-hidden .hf-mascot-toggle,#hf-assistant.hf-avatar-compact.hf-mascot-hidden .hf-mascot-toggle{top:auto!important;bottom:2px!important;left:var(--hf-plus-left,-46px)!important;right:auto!important}
+@media(max-width:620px){#hf-assistant.hf-mascot-hidden .hf-mascot-toggle,#hf-assistant.hf-avatar-compact.hf-mascot-hidden .hf-mascot-toggle{bottom:3px!important}}

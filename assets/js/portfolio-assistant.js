@@ -291,9 +291,20 @@
       } else launcher.focus({ preventScroll: true });
     }
 
+    // When Tyla is minimized, the + button sits just left of "Ask Tyla", wherever the page places that button.
+    const measureLauncher = () => {
+      const gap = 6;
+      const left = launcher.getBoundingClientRect().left - root.getBoundingClientRect().left;
+      root.style.setProperty("--hf-plus-left", `${Math.round(left - mascotToggle.offsetWidth - gap)}px`);
+    };
+    window.addEventListener("resize", measureLauncher, { passive: true });
+    window.addEventListener("load", measureLauncher, { once: true });
+    document.fonts?.ready?.then(measureLauncher);
+
     function setMascotHidden(nextHidden, persist = true) {
       hidden = nextHidden;
       root.classList.toggle("hf-mascot-hidden", hidden);
+      measureLauncher();
       stage.setAttribute("aria-hidden", "true");
       mascotToggle.textContent = hidden ? "+" : "−";
       const label = hidden ? `Show ${assistantName} mascot` : `Hide ${assistantName} mascot`;
@@ -750,12 +761,15 @@
     root.querySelectorAll(".hf-quick-prompt").forEach((button) => button.addEventListener("click", () => submitQuestion(button.dataset.prompt || button.textContent.trim())));
     document.addEventListener("keydown", (event) => { if (event.key === "Escape" && root.classList.contains("hf-chat-open")) setPanel(false); });
 
-    if (read(sessionStore, storage.intro) !== "1" && !hidden) {
+    // Greeting: every load (and refresh) of the home page; once per tab on other pages.
+    // Skipped when Tyla is hidden, or when she has a reaction carried over from the previous page.
+    const pending = read(sessionStore, storage.pending);
+    const onHomePage = Boolean(document.getElementById("profileHeadline"));
+    if (!hidden && !pending && (onHomePage || read(sessionStore, storage.intro) !== "1")) {
       write(sessionStore, storage.intro, "1");
       setTimeout(() => animate("wave", assistant.intro || `Hi! I'm ${assistantName}.`, 3500), 650);
     }
 
-    const pending = read(sessionStore, storage.pending);
     if (pending) {
       remove(sessionStore, storage.pending);
       let reaction = { emotion: "curious", message: "" };
