@@ -755,7 +755,7 @@ body.cursor-hovering .cursor-dot{
 }
 /* Touch devices: keep the page calm, but let Tyla (seasonal particles + reactions) stay animated. */
 @media (pointer:coarse) and (prefers-reduced-motion:no-preference){
-  :not(#hf-assistant, #hf-assistant *),:not(#hf-assistant *)::before,:not(#hf-assistant *)::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  :not(#hf-assistant, #hf-assistant *, .ambient-scene *),:not(#hf-assistant *, .ambient-scene *)::before,:not(#hf-assistant *, .ambient-scene *)::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 .typewriter-text {
   min-height: 150px;
@@ -2475,3 +2475,8 @@ html[data-mode="dark"] .terminal-command-grid .py-str{color:var(--dark-highlight
 }
 /* Featured project (SpendWise) title: a step smaller on tablets */
 @media(min-width:561px) and (max-width:760px){#projects .pj-tile:nth-child(1) .pj-name{font-size:1.25rem}}
+/* Touch screens: let the background helix dots keep a gentle, quick bob */
+@media (pointer:coarse) and (prefers-reduced-motion:no-preference){
+  .ambient-scene .ambient-helix i{animation:helixBob 2.2s ease-in-out calc(var(--i,0) * -.22s) infinite!important}
+}
+@keyframes helixBob{0%,100%{translate:0 0}50%{translate:0 -7px}}

@@ -85,9 +85,10 @@
     const years = experienceLabel();
     setHtml("profileStats", (hero.facts || []).map((fact) => {
       const value = fact.value === "auto" || (fact.key === "experienceYears" && !fact.value) ? years : fact.value;
-      const secondary = fact.secondary ? `<small>${escapeHtml(fact.secondary)}</small>` : "";
+      // A secondary note (e.g. "UPE Honor Society") sits on the same line as the label.
+      const label = fact.secondary ? `${fact.label} · ${fact.secondary}` : fact.label;
       const valueSuffix = fact.valueSuffix ? `<em class="profile-stat-suffix">${escapeHtml(fact.valueSuffix)}</em>` : "";
-      return `<div class="profile-stat${fact.secondary ? " profile-stat-combo" : ""}${fact.compact ? " profile-stat-compact" : ""}"><strong>${escapeHtml(value)}${valueSuffix}</strong><span>${escapeHtml(fact.label)}</span>${secondary}</div>`;
+      return `<div class="profile-stat${fact.compact ? " profile-stat-compact" : ""}"><strong>${escapeHtml(value)}${valueSuffix}</strong><span>${escapeHtml(label)}</span></div>`;
     }).join(""));
     setHtml("heroDetails", (hero.details || []).map((item) => {
       const value = item.key === "experience" && item.value === "auto" ? `${years} years` : item.value;

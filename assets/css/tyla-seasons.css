@@ -101,3 +101,9 @@
   #hf-assistant .hf-chat-entry{font-size:.9rem;max-width:92%}
   #hf-assistant .hf-chat-form input{font-size:16px}
 }
+
+/* Phones / touch: particles fall faster, and drop the per-flake shadow filter, which makes mobile animation choppy */
+@media(max-width:620px),(pointer:coarse){
+  #hf-assistant .hf-season .hf-sp{animation-duration:calc(var(--t) * .7)}
+  #hf-assistant .hf-season .hf-sp svg,#hf-assistant .hf-season-winter .hf-sp svg{filter:none}
+}

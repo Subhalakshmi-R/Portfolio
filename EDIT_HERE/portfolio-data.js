@@ -186,7 +186,7 @@
   personal: {
     title: "Off the Clock",
     teaser: "A quieter corner for the moments and interests that shape who I am outside of work.",
-    intro: "When I'm off the clock, you'll find me baking, noticing nature, and capturing small moments over a good cup of coffee. Pogo adds an extra dose of joy and warmth to all of it.",
+    intro: "You'll find me baking, noticing nature, and capturing small moments over a good cup of coffee. Pogo adds an extra dose of joy and warmth to all of it.",
     defaultView: "orbs",
     defaultItem: "pogo",
     views: [
