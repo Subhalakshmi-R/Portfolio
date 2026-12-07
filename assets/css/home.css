@@ -2481,3 +2481,9 @@ html[data-mode="dark"] .terminal-command-grid .py-str{color:var(--dark-highlight
 }
 @keyframes helixBob{0%,100%{translate:0 0}50%{translate:0 -7px}}
 #personalPanel .personal-panel-head[hidden]{display:none!important}
+/* Phones: let the "Tap to peek inside" switch flash too (the touch-screen motion freeze skips it) */
+@media (pointer:coarse) and (prefers-reduced-motion:no-preference){
+  #personal .offclock-switch.offclock-attention{animation-duration:1.2s!important;animation-iteration-count:3!important}
+  #personal .offclock-switch.offclock-attention::after{animation-duration:1.2s!important;animation-iteration-count:3!important}
+  #personal .offclock-switch.offclock-attention .offclock-switch-thumb{animation-duration:1.2s!important;animation-iteration-count:3!important}
+}

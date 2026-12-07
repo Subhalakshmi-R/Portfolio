@@ -107,3 +107,53 @@
   #hf-assistant .hf-season .hf-sp{animation-duration:calc(var(--t) * .7)}
   #hf-assistant .hf-season .hf-sp svg,#hf-assistant .hf-season-winter .hf-sp svg{filter:none}
 }
+
+/* Smooth particles: a filter on the stage forces the whole stage (Tyla + every flake) to be redrawn each
+   frame, which phones throttle, so flakes stall until you touch or scroll. Tyla's image keeps its own shadow. */
+#hf-assistant .hf-stage{filter:none!important}
+
+/* Phones / touch: flat 2D motion the GPU can run on its own, and a quicker fall */
+@media(max-width:620px),(pointer:coarse){
+  #hf-assistant .hf-season,#hf-assistant .hf-sp{transform-style:flat;perspective:none}
+  #hf-assistant .hf-season .hf-sp{animation-duration:calc(var(--t) * .6);backface-visibility:hidden}
+  #hf-assistant .hf-season-winter .hf-sp{animation-name:hfSnowM}
+  #hf-assistant .hf-season-spring .hf-sp{animation-name:hfPetalM}
+  #hf-assistant .hf-season-fall .hf-sp{animation-name:hfLeafM}
+  #hf-assistant .hf-season-summer .hf-sp{animation-name:hfPopM}
+  #hf-assistant .hf-season-summer .hf-sp-sparkle,#hf-assistant .hf-season-summer .hf-sp-sun{animation-name:hfTwinkleM}
+}
+@keyframes hfSnowM{
+  0%{transform:translate3d(0,-14px,0) rotate(0);opacity:0}
+  12%{opacity:1}
+  50%{transform:translate3d(var(--dx),90px,0) rotate(120deg)}
+  88%{opacity:1}
+  100%{transform:translate3d(calc(var(--dx) * -.4),190px,0) rotate(240deg);opacity:0}
+}
+@keyframes hfPetalM{
+  0%{transform:translate3d(-20px,-14px,0) rotate(0) scaleX(1);opacity:0}
+  12%{opacity:1}
+  35%{transform:translate3d(calc(var(--dx) + 6px),60px,0) rotate(120deg) scaleX(.5)}
+  65%{transform:translate3d(calc(var(--dx) * -.5),120px,0) rotate(250deg) scaleX(1)}
+  88%{opacity:1}
+  100%{transform:translate3d(24px,188px,0) rotate(380deg) scaleX(.6);opacity:0}
+}
+@keyframes hfLeafM{
+  0%{transform:translate3d(0,-16px,0) rotate(0) scaleY(1);opacity:0}
+  12%{opacity:1}
+  30%{transform:translate3d(var(--dx),50px,0) rotate(60deg) scaleY(.55)}
+  60%{transform:translate3d(calc(var(--dx) * -1),112px,0) rotate(-30deg) scaleY(1)}
+  88%{opacity:1}
+  100%{transform:translate3d(calc(var(--dx) * .5),186px,0) rotate(40deg) scaleY(.6);opacity:0}
+}
+@keyframes hfPopM{
+  0%{transform:translate3d(0,0,0) scale(.4);opacity:0}
+  12%{opacity:1}
+  70%{transform:translate3d(var(--dx),-120px,0) scale(1);opacity:1}
+  80%{transform:translate3d(var(--dx),-132px,0) scale(1.45);opacity:.5}
+  86%,100%{transform:translate3d(var(--dx),-136px,0) scale(1.8);opacity:0}
+}
+@keyframes hfTwinkleM{
+  0%,100%{transform:translate3d(0,0,0) scale(0) rotate(0);opacity:0}
+  30%{transform:translate3d(0,-6px,0) scale(1.1) rotate(60deg);opacity:1}
+  60%{transform:translate3d(0,-10px,0) scale(.8) rotate(120deg);opacity:.8}
+}
