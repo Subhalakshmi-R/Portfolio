@@ -1,7 +1,7 @@
 {
   "version": "2026-12-02.1",
   "owner": "Subhalakshmi Ramasundaram",
-  "generatedAt": "2026-12-07T07:19:02.904Z",
+  "generatedAt": "2026-12-07T15:04:14.618Z",
   "documents": [
     {
       "id": "recruiter-overview",
@@ -133,7 +133,7 @@
     {
       "id": "education-1",
       "title": "Drexel University",
-      "content": "Drexel University\nMaster of Science in Information Systems\nCompleted: Jun 2026 · GPA 4.0\nData Analytics\nWeb App Development\nProject Management",
+      "content": "Drexel University\nMaster of Science in Information Systems\nCompleted: Jun 2026 · GPA 4.0\nData Analytics & AI\nWeb App Development",
       "url": "index.html#education",
       "metadata": {
         "section": "education"
@@ -142,7 +142,7 @@
     {
       "id": "education-2",
       "title": "Rajalakshmi Engineering College",
-      "content": "Rajalakshmi Engineering College\nBachelor of Engineering in Computer Science\nCompleted: Apr 2021 · GPA 3.62\nComputer Science\nSoftware Development\nLeadership",
+      "content": "Rajalakshmi Engineering College\nBachelor of Engineering in Computer Science\nCompleted: Apr 2021 · GPA 3.62\nSoftware Development\nProject Management",
       "url": "index.html#education",
       "metadata": {
         "section": "education"

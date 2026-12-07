@@ -84,7 +84,7 @@
       { value: "4.0", label: "MS GPA", secondary: "UPE Honor Society" }
     ],
     details: [
-      { key: "experience", value: "4+ years across analytics + development + automation + enterprise systems" },      { key: "stack", value: ["SQL", "Python", "Power BI", "Qlik", "AWS", "Pega"] }
+      { key: "experience", value: "4+ years across analytics + development + automation" },      { key: "stack", value: ["SQL", "Python", "Power BI", "Qlik", "AWS", "Pega"] }
     ],
     noteHighlight: "familiarity is not the boundary",
     note: "Most recently at Mondre Energy, I turned billing, cost, and usage data into decision-ready Power BI analysis.",
@@ -279,13 +279,13 @@
       logo: "EDIT_HERE/media/logos/drexel-logo.png", alt: "Drexel logo",
       school: "Drexel University",
       lines: ["Master of Science in Information Systems", "Completed: Jun 2026 · GPA 4.0"],
-      badges: ["Data Analytics", "Web App Development", "Project Management"]
+      badges: ["Data Analytics & AI", "Web App Development"]
     },
     {
       logo: "EDIT_HERE/media/logos/rec-logo.png", alt: "REC logo",
       school: "Rajalakshmi Engineering College",
       lines: ["Bachelor of Engineering in Computer Science", "Completed: Apr 2021 · GPA 3.62"],
-      badges: ["Computer Science", "Software Development", "Leadership"]
+      badges: ["Software Development", "Project Management"]
     }
   ],
 
