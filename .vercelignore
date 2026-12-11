@@ -1,3 +1,6 @@
 # Dev-only files that should not be deployed
 tools/
 *.md
+
+# Private content that is not public yet (managed by tools/export-rag-content.cjs)
+EDIT_HERE/private/

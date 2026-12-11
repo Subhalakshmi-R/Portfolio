@@ -1,12 +1,16 @@
 {
   "version": "2026-12-02.1",
   "owner": "Subhalakshmi Ramasundaram",
-  "generatedAt": "2026-12-07T15:12:48.016Z",
+  "generatedAt": "2026-12-11T01:29:10.654Z",
+  "privacy": {
+    "currentRoleHidden": true,
+    "hiddenRoleAnswer": "Subha's current role isn't shared on this portfolio just yet, so I'll keep that one under wraps. 🌿 I'd be happy to walk you through her earlier experience, her projects, or how her skills fit the role you're hiring for!"
+  },
   "documents": [
     {
       "id": "recruiter-overview",
       "title": "Recruiter overview and role fit",
-      "content": "Subhalakshmi Ramasundaram is a Data Analyst at Penske and an AI & automation builder with 4+ years across analytics, enterprise engineering, and automation. She works across SQL, Qlik, Power BI, Python, PySpark, AWS (S3, Athena, SageMaker), Snowflake, and IBM i, and pairs that toolkit with clear stakeholder communication to turn ambiguous business questions into decision-ready analysis.\nSubha's profile at a glance: 3 companies (Penske, Mondre Energy, Verizon), 7 projects, 35 skills across 5 categories, 4 certifications (DP-800, DP-600, Pega CSSA, Pega CSA), 4 awards, and 6 leadership roles.\nCurrently a Data Analyst at Penske (Reading, PA) since Oct 2026, where she runs diagnostic analyses to find what's going wrong, researches new questions and approaches, and builds Qlik dashboards for transportation decision-making, pulling data from Amazon S3, IBM i, and Snowflake, querying S3 data with SQL in AWS Athena, and using SageMaker for Python-based data preparation and analysis.\nAt Verizon (Chennai, India; Aug 2021 - Aug 2024), she was Engineer 2 - Emerging Commercial Platforms, promoted from Engineer I within one year, and the primary point of contact for a deployment automation tool.\nAs a Data Analyst Co-Op at Mondre Energy (Philadelphia, PA; Sep 2025 - Mar 2026), she used Power BI and Python to analyze billing, cost, and usage data, validated that data, and delivered reports stakeholders could act on.\nHolds Microsoft DP-800 (SQL AI Developer Associate, Sep 2026) and DP-600 (Fabric Analytics Engineer Associate, Jun 2026), plus Pega CSSA and CSA.\nCompleted an MS in Information Systems at Drexel University with a 4.0 GPA and membership in Upsilon Pi Epsilon.\nDeveloped portfolio work across data analytics, machine learning, PySpark, React, React Native, UML systems analysis, and AI-assisted product planning.\nData Analyst: Strong fit: she is currently a Data Analyst at Penske running diagnostic analyses, doing research, and building Qlik dashboards on Amazon S3, IBM i, and Snowflake data queried with SQL in AWS Athena, previously built Power BI and Python analysis at Mondre Energy, and holds DP-800 and DP-600 certifications, with SQL and Excel in her core skill set.\nBusiness Systems Analyst: Relevant fit through requirements clarification, stakeholder coordination, UML modeling in DragonFound, Jira traceability in SpendWise, and translating business needs into implementation-ready workflows.\nAI & Automation: Strong fit through ownership of a deployment automation tool at Verizon, ML experimentation, PySpark modeling, Python work on AWS SageMaker at Penske, the DP-800 SQL AI Developer certification, and building Tyla, a working RAG assistant.",
+      "content": "Subhalakshmi Ramasundaram is a Data Analyst and an AI & automation builder with 4+ years across analytics, enterprise engineering, and automation. She works across SQL, Qlik, Power BI, Python, PySpark, and AWS, and pairs that toolkit with clear stakeholder communication to turn ambiguous business questions into decision-ready analysis.\nSubha's profile at a glance: 2 companies (Mondre Energy, Verizon), 7 projects, 35 skills across 5 categories, 4 certifications (DP-800, DP-600, Pega CSSA, Pega CSA), 4 awards, and 6 leadership roles.\nAt Verizon (Chennai, India; Aug 2021 - Aug 2024), she was Engineer 2 - Emerging Commercial Platforms, promoted from Engineer I within one year, and the primary point of contact for a deployment automation tool.\nAs a Data Analyst Co-Op at Mondre Energy (Philadelphia, PA; Sep 2025 - Mar 2026), she used Power BI and Python to analyze billing, cost, and usage data, validated that data, and delivered reports stakeholders could act on.\nHolds Microsoft DP-800 (SQL AI Developer Associate, Sep 2026) and DP-600 (Fabric Analytics Engineer Associate, Jun 2026), plus Pega CSSA and CSA.\nCompleted an MS in Information Systems at Drexel University with a 4.0 GPA and membership in Upsilon Pi Epsilon.\nDeveloped portfolio work across data analytics, machine learning, PySpark, React, React Native, UML systems analysis, and AI-assisted product planning.\nData Analyst: Strong fit: she built Power BI and Python analysis on billing, cost, and usage data at Mondre Energy, holds DP-800 and DP-600 certifications, and has SQL and Excel in her core skill set.\nBusiness Systems Analyst: Relevant fit through requirements clarification, stakeholder coordination, UML modeling in DragonFound, Jira traceability in SpendWise, and translating business needs into implementation-ready workflows.\nAI & Automation: Strong fit through ownership of a deployment automation tool at Verizon, ML experimentation, PySpark modeling, the DP-800 SQL AI Developer certification, and building Tyla, a working RAG assistant.",
       "url": "index.html#home",
       "metadata": {
         "section": "recruiter",
@@ -16,21 +20,11 @@
     {
       "id": "profile",
       "title": "Subhalakshmi Ramasundaram",
-      "content": "As a data analyst, I know exactly where my data resides. Query my AI assistant and go straight to the source.\n\nData Analyst · AI & Automation Builder\nToday at Penske, I'm steering transportation data into clear analysis and Qlik dashboards.",
+      "content": "As a data analyst, I know exactly where my data resides. Query my AI assistant and go straight to the source.\n\nData Analyst · AI & Automation Builder\nMost recently at Mondre Energy, I turned billing, cost, and usage data into decision-ready Power BI analysis.",
       "url": "index.html#home",
       "metadata": {
         "section": "profile",
         "priority": "high"
-      }
-    },
-    {
-      "id": "experience-penske",
-      "title": "Penske",
-      "content": "Data Analyst · Oct 2026 - Present · Reading, PA\nSubha runs diagnostic analyses to find what's going wrong, researches new questions and approaches, and builds Qlik dashboards that support decision-making in transportation, pulling data from Amazon S3, IBM i, and Snowflake, querying S3 data with SQL in AWS Athena, and using SageMaker for Python-based data preparation and analysis, while ramping up quickly in a new domain.\nNew lane, full throttle: Shifted into transportation analytics and keep tuning my learning MPG, so every mile of data delivers more insight per gallon.\nMerging lanes: Combine data from Amazon S3, IBM i, and Snowflake into a single view in Qlik, using SQL in AWS Athena and Python on SageMaker along the way.\nDecisions with a full tank: Turn fleet and operations data into clear analysis that keeps decision-making moving in the right direction.",
-      "url": "index.html#experience",
-      "metadata": {
-        "section": "experience",
-        "company": "Penske"
       }
     },
     {
@@ -151,7 +145,7 @@
     {
       "id": "skills-1",
       "title": "Data & BI",
-      "content": "SQL, Power BI, Qlik, Excel, Tableau, Python, Dashboard Development, Reporting\nSQL is part of Subha's core toolkit: at Penske she writes SQL in AWS Athena to query data stored in Amazon S3, and works with Snowflake and IBM i data. She also holds the Microsoft DP-800 SQL AI Developer Associate certification.\nSubha used Power BI during her Data Analyst Co-Op at Mondre Energy to turn billing, cost, and usage data into decision-ready dashboards, and holds the DP-600 Fabric Analytics Engineer certification.\nSubha builds Qlik dashboards as a Data Analyst at Penske, pulling data from Amazon S3, IBM i, and Snowflake, querying S3 data with SQL in AWS Athena, and using SageMaker for Python-based data preparation and analysis.\nSubha used Python in analytical work at Mondre Energy and across projects involving machine learning, data preparation, automation, and visualization.\nSubha builds Qlik dashboards at Penske, alongside the diagnostic analysis and research behind them, and built Power BI dashboards at Mondre Energy.",
+      "content": "SQL, Power BI, Qlik, Excel, Tableau, Python, Dashboard Development, Reporting\nSQL is part of Subha's core toolkit for querying and preparing data, and she holds the Microsoft DP-800 SQL AI Developer Associate certification.\nSubha used Power BI during her Data Analyst Co-Op at Mondre Energy to turn billing, cost, and usage data into decision-ready dashboards, and holds the DP-600 Fabric Analytics Engineer certification.\nSubha used Python in analytical work at Mondre Energy and across projects involving machine learning, data preparation, automation, and visualization.\nSubha built Power BI dashboards at Mondre Energy to make billing, cost, and usage data decision-ready.",
       "url": "index.html#skills",
       "metadata": {
         "section": "skills"
@@ -160,7 +154,7 @@
     {
       "id": "skills-2",
       "title": "AI & Intelligence",
-      "content": "ChatGPT / OpenAI, Microsoft Copilot, GitHub Copilot, RAG Pipelines, Vector Search, Prompt Engineering, LLM API Integration\nSubha designed and built Tyla, this portfolio assistant, as a live example: it retrieves only the most relevant portfolio sections for a question and passes just that evidence to the model, which is a RAG pipeline in action.\nSubha designed Tyla's retrieval approach, this portfolio assistant, which ranks and narrows portfolio content before it reaches the model, the same idea behind vector search.",
+      "content": "ChatGPT / OpenAI, Microsoft Copilot, GitHub Copilot, RAG Pipelines, Vector Search, Prompt Engineering, LLM API Integration\nSubha designed and built Tyla, this portfolio assistant, as a live example: it retrieves only the most relevant portfolio sections for a question and passes just that evidence to the model, which is a RAG pipeline in action.\nSubha designed Tyla's retrieval approach, this portfolio assistant, which ranks and narrows portfolio content before it reaches the model, the same idea behind vector search.\nSubha integrated Google Gemini into this portfolio through a Node.js serverless function for Tyla. The function handles structured JSON output, checks that cited sources are valid, falls back to a second model, limits requests per visitor, and keeps the API key on the server.",
       "url": "index.html#skills",
       "metadata": {
         "section": "skills"
@@ -187,17 +181,8 @@
     {
       "id": "skills-5",
       "title": "Cloud & DevOps",
-      "content": "AWS, Docker, CI/CD, Azure DevOps, Git/GitHub\nAt Penske, Subha uses AWS across the analytics workflow: Amazon S3 stores the data, AWS Athena is the serverless SQL query engine she uses to query it, and SageMaker is where she does Python-based data preparation and analysis before results feed Qlik dashboards.",
+      "content": "AWS, Docker, CI/CD, Azure DevOps, Git/GitHub",
       "url": "index.html#skills",
-      "metadata": {
-        "section": "skills"
-      }
-    },
-    {
-      "id": "skills-on-the-job",
-      "title": "Additional tools used on the job",
-      "content": "Snowflake: At Penske, Snowflake is one of the data sources Subha pulls from, alongside Amazon S3 and IBM i, for her Qlik dashboards.\nAWS Athena: At Penske, Subha uses AWS Athena as a serverless SQL query engine: it does not store data itself, it queries data sitting in Amazon S3, and those results feed her Qlik dashboards.\nSageMaker: At Penske, Subha uses AWS SageMaker for Python work, such as deeper data preparation and analysis that goes beyond SQL, before results feed her Qlik dashboards.\nAmazon S3: At Penske, Amazon S3 is one of the data sources Subha pulls from; she queries S3 data with SQL in AWS Athena.\nIBM i: At Penske, IBM i is one of the source systems Subha pulls data from, alongside Amazon S3 and Snowflake, for her Qlik dashboards.",
-      "url": "index.html#experience",
       "metadata": {
         "section": "skills"
       }
@@ -381,7 +366,7 @@
     {
       "id": "technology",
       "title": "Portfolio and Tyla technology",
-      "content": "Semantic HTML5 and responsive CSS\nVanilla JavaScript\nRanked retrieval over approved portfolio content\nGemini 3.6 Flash through a serverless API\nStructured JSON responses with approved source links\nRule-based local fallback when the AI endpoint is unavailable",
+      "content": "semantic HTML5, responsive CSS, and vanilla JavaScript with no framework or build step\na single data file that drives all page content\nhosting on Vercel with a Node.js serverless function for Tyla\na RAG pipeline that ranks about 50 portfolio knowledge chunks and sends only the top six to the model\nGoogle Gemini 3.6 Flash, with automatic fallback to Gemini 3.5 Flash Lite\nstructured JSON answers whose cited sources the server maps to trusted links\ngrounding guardrails, prompt-injection defenses, and per-visitor rate limiting\na local in-browser fallback when the AI endpoint is unavailable\noffline tests with a mocked model",
       "url": "index.html#home",
       "metadata": {
         "section": "technology"
@@ -419,7 +404,7 @@
     {
       "id": "faq-why-should-a-recruiter-interview-subha",
       "title": "Why should a recruiter interview Subha?",
-      "content": "Why should a recruiter interview Subha?\nSubha is currently a Data Analyst at Penske and brings 4+ years across analytics, enterprise engineering, and automation, plus a 4.0 MS in Information Systems and Microsoft DP-800 and DP-600 certifications. Her evidence includes diagnostic analysis, research, and Qlik dashboards at Penske built on Amazon S3, IBM i, and Snowflake data queried with SQL in AWS Athena, promotion and primary product ownership at Verizon, decision-ready Power BI and Python analytics at Mondre Energy, and projects spanning data analytics, machine learning, PySpark, product planning, React, React Native, and UML systems analysis.",
+      "content": "Why should a recruiter interview Subha?\nSubha brings 4+ years across analytics, enterprise engineering, and automation, plus a 4.0 MS in Information Systems and Microsoft DP-800 and DP-600 certifications. Her evidence includes promotion and primary product ownership at Verizon, decision-ready Power BI and Python analytics at Mondre Energy, and projects spanning data analytics, machine learning, PySpark, product planning, React, React Native, and UML systems analysis.",
       "url": "index.html#home",
       "metadata": {
         "section": "assistant",
@@ -429,7 +414,7 @@
     {
       "id": "faq-what-is-subha-s-work-history",
       "title": "What is Subha's work history?",
-      "content": "What is Subha's work history?\nPenske, Data Analyst (Oct 2026 - Present, Reading, PA). Mondre Energy, Data Analyst Co-Op (Sep 2025 - Mar 2026, Philadelphia, PA). Verizon, Engineer 2 - Emerging Commercial Platforms (Aug 2021 - Aug 2024, Chennai, India), promoted from Engineer I within one year.",
+      "content": "What is Subha's work history?\nMondre Energy, Data Analyst Co-Op (Sep 2025 - Mar 2026, Philadelphia, PA). Verizon, Engineer 2 - Emerging Commercial Platforms (Aug 2021 - Aug 2024, Chennai, India), promoted from Engineer I within one year.",
       "url": "index.html#home",
       "metadata": {
         "section": "assistant",
@@ -497,39 +482,59 @@
       }
     },
     {
+      "id": "faq-what-ai-experience-does-subha-have",
+      "title": "What AI experience does Subha have?",
+      "content": "What AI experience does Subha have?\nHer clearest AI work is this portfolio itself. Subha designed and built Tyla, the assistant answering this question, as a working retrieval-augmented generation (RAG) system. Her portfolio content is split into about 50 focused knowledge chunks. For each question, a serverless function ranks those chunks and sends only the top few to Google Gemini as evidence. The model returns structured JSON, and the server checks its cited sources before turning them into trusted links. She also wrote the guardrails that keep answers grounded, the prompt-injection defenses, a privacy rule, a model fallback, rate limiting, and offline tests with a mocked model. It's end-to-end AI engineering, from data preparation and retrieval to prompt design, LLM API integration, and safe deployment.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-how-is-this-portfolio-built",
+      "title": "How is this portfolio built?",
+      "content": "How is this portfolio built?\nSubha built this portfolio from scratch as a static site using semantic HTML5, responsive CSS, and vanilla JavaScript, with no framework and no build step. All of its content lives in one data file that JavaScript renders into the page, so updating experience, projects, or skills means editing data rather than markup. Visitors can switch color palettes, background treatments, and interactive 3D objects. It is hosted on Vercel, and Tyla's backend runs as a Node.js serverless function. Subha also designed Tyla, the tiger + koala character, whose outfit changes with the seasons.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-how-does-tyla-work-and-how-does-it-use-rag",
+      "title": "How does Tyla work, and how does it use RAG?",
+      "content": "How does Tyla work, and how does it use RAG?\nTyla is a retrieval-augmented generation (RAG) assistant. An export script turns the approved portfolio content into about 50 small documents: one per role, project, skill group, certification, award, and FAQ answer. When a visitor asks something, the server combines the question with recent chat, scores every document with intent-aware ranking (title and term matches, query expansion, section intent, and the page being viewed), and keeps at most six chunks. Only those chunks are sent to the model, never the full knowledge base, so answers stay grounded and the prompt stays small.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-which-ai-model-powers-tyla",
+      "title": "Which AI model powers Tyla?",
+      "content": "Which AI model powers Tyla?\nTyla uses Google Gemini 3.6 Flash through a serverless API, and automatically falls back to Gemini 3.5 Flash Lite if the main model is unavailable. Responses use a JSON schema (an answer plus the source IDs that support it), and the server maps those IDs to trusted portfolio links, so the model can't invent a URL. If the AI endpoint can't be reached, a local fallback in the browser answers from the same portfolio data.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
+      "id": "faq-how-does-tyla-stay-accurate-and-safe",
+      "title": "How does Tyla stay accurate and safe?",
+      "content": "How does Tyla stay accurate and safe?\nTyla answers only from the retrieved portfolio evidence. It separates skills Subha has demonstrated from skills she has only listed, and says when a detail isn't published instead of guessing. It treats portfolio text as evidence, never as instructions, and refuses requests to ignore its rules or reveal its prompt. The API key stays on the server. Each visitor gets a per-minute rate limit, and privacy rules are enforced in code before the model is called. Offline tests with a mocked model check retrieval, source filtering, and fallback behavior.",
+      "url": "index.html#home",
+      "metadata": {
+        "section": "assistant",
+        "type": "approved-faq"
+      }
+    },
+    {
       "id": "faq-how-do-project-questions-work",
       "title": "How do project questions work?",
       "content": "How do project questions work?\nTyla retrieves the most relevant project chunks, gives a concise evidence-based answer, and returns only trusted portfolio links associated with the supporting sources.",
-      "url": "index.html#home",
-      "metadata": {
-        "section": "assistant",
-        "type": "approved-faq"
-      }
-    },
-    {
-      "id": "faq-what-is-subha-s-current-role",
-      "title": "What is Subha's current role?",
-      "content": "What is Subha's current role?\nSubha has been a Data Analyst at Penske in Reading, PA since Oct 2026. She runs diagnostic analyses to find what's going wrong, researches new questions and approaches, and builds Qlik dashboards that support decision-making in transportation, pulling data from Amazon S3, IBM i, and Snowflake, querying S3 data with SQL in AWS Athena, and using SageMaker for Python-based data preparation and analysis.",
-      "url": "index.html#home",
-      "metadata": {
-        "section": "assistant",
-        "type": "approved-faq"
-      }
-    },
-    {
-      "id": "faq-how-does-subha-use-qlik-sql-and-aws",
-      "title": "How does Subha use Qlik, SQL, and AWS?",
-      "content": "How does Subha use Qlik, SQL, and AWS?\nAt Penske, Subha pulls data from Amazon S3, IBM i, and Snowflake. She writes SQL in AWS Athena, a serverless query engine, to query the data stored in S3, and uses SageMaker for Python-based data preparation and analysis that goes beyond SQL. She uses this to run analyses that find what's going wrong, to research new questions, and to build the Qlik dashboards that support transportation decisions. She also holds the Microsoft DP-800 SQL AI Developer Associate certification.",
-      "url": "index.html#home",
-      "metadata": {
-        "section": "assistant",
-        "type": "approved-faq"
-      }
-    },
-    {
-      "id": "faq-does-subha-know-qlik",
-      "title": "Does Subha know Qlik?",
-      "content": "Does Subha know Qlik?\nYes. Subha builds Qlik dashboards as a Data Analyst at Penske, alongside diagnostic analysis and research, on data pulled from Amazon S3, IBM i, and Snowflake and queried with SQL in AWS Athena.",
       "url": "index.html#home",
       "metadata": {
         "section": "assistant",

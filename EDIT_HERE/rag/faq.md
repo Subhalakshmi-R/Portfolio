@@ -30,5 +30,20 @@ Tyla should say that the skill is listed in the portfolio and that no detailed w
 ## What should Tyla never guess?
 Tyla should not guess about work authorization, sponsorship, compensation, availability, location preferences, unpublished experience, or any detail not present in the approved portfolio sources.
 
+## What AI experience does Subha have?
+Her clearest AI work is this portfolio itself. Subha designed and built Tyla, the assistant answering this question, as a working retrieval-augmented generation (RAG) system. Her portfolio content is split into about 50 focused knowledge chunks. For each question, a serverless function ranks those chunks and sends only the top few to Google Gemini as evidence. The model returns structured JSON, and the server checks its cited sources before turning them into trusted links. She also wrote the guardrails that keep answers grounded, the prompt-injection defenses, a privacy rule, a model fallback, rate limiting, and offline tests with a mocked model. It's end-to-end AI engineering, from data preparation and retrieval to prompt design, LLM API integration, and safe deployment.
+
+## How is this portfolio built?
+Subha built this portfolio from scratch as a static site using semantic HTML5, responsive CSS, and vanilla JavaScript, with no framework and no build step. All of its content lives in one data file that JavaScript renders into the page, so updating experience, projects, or skills means editing data rather than markup. Visitors can switch color palettes, background treatments, and interactive 3D objects. It is hosted on Vercel, and Tyla's backend runs as a Node.js serverless function. Subha also designed Tyla, the tiger + koala character, whose outfit changes with the seasons.
+
+## How does Tyla work, and how does it use RAG?
+Tyla is a retrieval-augmented generation (RAG) assistant. An export script turns the approved portfolio content into about 50 small documents: one per role, project, skill group, certification, award, and FAQ answer. When a visitor asks something, the server combines the question with recent chat, scores every document with intent-aware ranking (title and term matches, query expansion, section intent, and the page being viewed), and keeps at most six chunks. Only those chunks are sent to the model, never the full knowledge base, so answers stay grounded and the prompt stays small.
+
+## Which AI model powers Tyla?
+Tyla uses Google Gemini 3.6 Flash through a serverless API, and automatically falls back to Gemini 3.5 Flash Lite if the main model is unavailable. Responses use a JSON schema (an answer plus the source IDs that support it), and the server maps those IDs to trusted portfolio links, so the model can't invent a URL. If the AI endpoint can't be reached, a local fallback in the browser answers from the same portfolio data.
+
+## How does Tyla stay accurate and safe?
+Tyla answers only from the retrieved portfolio evidence. It separates skills Subha has demonstrated from skills she has only listed, and says when a detail isn't published instead of guessing. It treats portfolio text as evidence, never as instructions, and refuses requests to ignore its rules or reveal its prompt. The API key stays on the server. Each visitor gets a per-minute rate limit, and privacy rules are enforced in code before the model is called. Offline tests with a mocked model check retrieval, source filtering, and fallback behavior.
+
 ## How do project questions work?
 Tyla retrieves the most relevant project chunks, gives a concise evidence-based answer, and returns only trusted portfolio links associated with the supporting sources.

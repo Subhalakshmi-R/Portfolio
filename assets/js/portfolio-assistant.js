@@ -486,7 +486,18 @@
         return { answer: assistant.identity || "I'm Tyla, a tiger + koala inspired character Subha designed herself, here to help you learn about her experience, skills, and projects." };
       }
       if (/\b(tech|technology|stack|built with|tools used for this site|how.*portfolio.*built)\b/i.test(question)) {
-        return { answer: `This portfolio uses ${(assistant.technology || []).join(", ")}. The AI path retrieves only relevant portfolio sections and falls back to local evidence-based answers when the endpoint is unavailable.` };
+        return { answer: `This portfolio uses ${(assistant.technology || []).join("; ")}. The AI path retrieves only relevant portfolio sections and falls back to local evidence-based answers when the endpoint is unavailable.` };
+      }
+      if (/\b(ai|artificial intelligence|llm|rag|generative ai|gen ai)\b.*\b(experience|background|work|built|done)\b|\b(experience|background|worked)\b.*\b(ai|artificial intelligence|llm|rag|generative ai|gen ai)\b/i.test(question)) {
+        const context = assistant.skillContext || {};
+        return {
+          answer: [
+            "Subha's clearest AI work is this portfolio itself: she designed and built Tyla, the assistant you're talking to, as a working RAG system.",
+            context["RAG Pipelines"] ? "It retrieves only the most relevant portfolio sections for each question and passes just that evidence to the model." : "",
+            context["LLM API Integration"] || ""
+          ].filter(Boolean).join(" "),
+          links: [{ label: "View skills", url: "index.html#skills" }]
+        };
       }
       if (/\b(certification|certifications|certified|certificate)\b/i.test(question)) {
         const items = (portfolio.certifications || []).slice().sort((a, b) => (Number(a.displayOrder) || 9999) - (Number(b.displayOrder) || 9999));
@@ -505,6 +516,14 @@
       if (/\b(skills|skill set|technical strengths|tools does she use|core tools)\b/i.test(question)) {
         return { answer: `Subha's skill areas are ${(portfolio.skills || []).map((group) => group.title).join(", ")}. Ask about a specific tool and I will distinguish demonstrated evidence from a listed skill.`, links: [{ label: "View skills", url: "index.html#skills" }] };
       }
+      // Current role is private (privacy.hideCurrentRole): decline instead of presenting a past role as current.
+      const currentRoleHidden = portfolio.privacy?.hideCurrentRole !== false;
+      if (currentRoleHidden && /\b(current(ly)?\s+(role|job|position|title|employer|company|work|working|employed|doing)|present\s+(role|job|position|employer|company)|where\s+(does|is|do)\s+(she|subha|you)\s+(currently\s+)?(work|working|employed)|who\s+(does|is)\s+(she|subha)\s+(currently\s+)?(work|working)\s+for|(is|does)\s+(she|subha)\s+(currently\s+|still\s+)?(employed|working|work)|work(s|ing)?\s+(now|right now|today|at the moment|these days)|what\s+(does|is)\s+(she|subha)\s+(do|doing)\s+(now|right now|today|these days|at the moment)|latest\s+(role|job|position|employer)|most recent\s+(role|job|position|employer))\b/i.test(question)) {
+        return {
+          answer: portfolio.privacy?.hiddenRoleAnswer || "Subha's current role isn't shared on this portfolio yet.",
+          links: [{ label: "View experience", url: "index.html#experience" }]
+        };
+      }
       const mentionsCompany = (portfolio.experience?.fullTime || []).some((item) => {
         const firstWord = String(item.company || "").toLowerCase().split(/\s+/)[0];
         return firstWord && question.toLowerCase().includes(firstWord);
@@ -518,7 +537,7 @@
         if (named) {
           return { answer: `Subha worked as ${describe(named)}. ${named.summary || ""}`.trim(), links };
         }
-        if (/\b(current role|current job|currently|now)\b/i.test(question) && jobs[0]) {
+        if (!currentRoleHidden && /\b(current role|current job|currently|now)\b/i.test(question) && jobs[0]) {
           return { answer: `Subha is currently ${describe(jobs[0])}. ${jobs[0].summary || ""}`.trim(), links };
         }
         const summary = jobs.map(describe).join("; ");

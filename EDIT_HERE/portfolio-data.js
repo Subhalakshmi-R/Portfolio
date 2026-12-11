@@ -7,8 +7,10 @@
 
   // Hide flag for your current role (details live in EDIT_HERE/private/current-role.js).
   // To show it: set hideCurrentRole to false, run node tools/export-rag-content.cjs, then commit, push and redeploy.
+  // While hidden, Tyla answers any question about her current role or employer with hiddenRoleAnswer.
   privacy: {
-    hideCurrentRole: false
+    hideCurrentRole: true,
+    hiddenRoleAnswer: "Subha's current role isn't shared on this portfolio just yet, so I'll keep that one under wraps. 🌿 I'd be happy to walk you through her earlier experience, her projects, or how her skills fit the role you're hiring for!"
   },
 
   config: {
@@ -141,12 +143,15 @@
       "AI & Automation": "Strong fit through ownership of a deployment automation tool at Verizon, ML experimentation, PySpark modeling, the DP-800 SQL AI Developer certification, and building Tyla, a working RAG assistant."
     },
     technology: [
-      "Semantic HTML5 and responsive CSS",
-      "Vanilla JavaScript",
-      "Ranked retrieval over approved portfolio content",
-      "Gemini 3.6 Flash through a serverless API",
-      "Structured JSON responses with approved source links",
-      "Rule-based local fallback when the AI endpoint is unavailable"
+      "semantic HTML5, responsive CSS, and vanilla JavaScript with no framework or build step",
+      "a single data file that drives all page content",
+      "hosting on Vercel with a Node.js serverless function for Tyla",
+      "a RAG pipeline that ranks about 50 portfolio knowledge chunks and sends only the top six to the model",
+      "Google Gemini 3.6 Flash, with automatic fallback to Gemini 3.5 Flash Lite",
+      "structured JSON answers whose cited sources the server maps to trusted links",
+      "grounding guardrails, prompt-injection defenses, and per-visitor rate limiting",
+      "a local in-browser fallback when the AI endpoint is unavailable",
+      "offline tests with a mocked model"
     ],
     tone: {
       summary: "Warm, concise, specific, recruiter-friendly, and evidence-based.",
@@ -172,7 +177,8 @@
       "UML": "Subha applied use cases, business rules, domain modeling, and sequence diagrams in the DragonFound systems-analysis project.",
       "Jira": "Subha used Jira to create delivery traceability for the SpendWise fintech planning case study.",
       "RAG Pipelines": "Subha designed and built Tyla, this portfolio assistant, as a live example: it retrieves only the most relevant portfolio sections for a question and passes just that evidence to the model, which is a RAG pipeline in action.",
-      "Vector Search": "Subha designed Tyla's retrieval approach, this portfolio assistant, which ranks and narrows portfolio content before it reaches the model, the same idea behind vector search.",
+      "LLM API Integration": "Subha integrated Google Gemini into this portfolio through a Node.js serverless function for Tyla. The function handles structured JSON output, checks that cited sources are valid, falls back to a second model, limits requests per visitor, and keeps the API key on the server.",
+      "Vector Search":"Subha designed Tyla's retrieval approach, this portfolio assistant, which ranks and narrows portfolio content before it reaches the model, the same idea behind vector search.",
       "Salesforce": "Subha built her Salesforce familiarity by participating in a Salesforce Learnathon, where she completed hands-on learning modules on the platform."
     },
     quickPrompts: [

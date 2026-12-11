@@ -166,6 +166,10 @@ const output = {
   version: portfolio.config.contentVersion,
   owner: portfolio.config.name,
   generatedAt: new Date().toISOString(),
+  // Tells api/tyla.mjs to decline current-role questions instead of answering from older roles.
+  privacy: revealCurrentRole
+    ? { currentRoleHidden: false }
+    : { currentRoleHidden: true, hiddenRoleAnswer: portfolio.privacy?.hiddenRoleAnswer || "Subha's current role isn't shared on this portfolio yet." },
   documents,
   links: (portfolio.contacts || []).map((item) => ({ label: item.label, type: item.type, value: item.value })),
   tone: assistant.tone
