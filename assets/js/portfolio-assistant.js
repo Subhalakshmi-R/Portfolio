@@ -492,7 +492,7 @@
         const context = assistant.skillContext || {};
         return {
           answer: [
-            "Subha's clearest AI work is this portfolio itself: she designed and built Tyla, the assistant you're talking to, as a working RAG system.",
+            "Subha's recent AI work is this portfolio itself: she designed and built Tyla, the assistant you're talking to, as a working RAG system.",
             context["RAG Pipelines"] ? "It retrieves only the most relevant portfolio sections for each question and passes just that evidence to the model." : "",
             context["LLM API Integration"] || ""
           ].filter(Boolean).join(" "),
@@ -516,7 +516,6 @@
       if (/\b(skills|skill set|technical strengths|tools does she use|core tools)\b/i.test(question)) {
         return { answer: `Subha's skill areas are ${(portfolio.skills || []).map((group) => group.title).join(", ")}. Ask about a specific tool and I will distinguish demonstrated evidence from a listed skill.`, links: [{ label: "View skills", url: "index.html#skills" }] };
       }
-      // Current role is private (privacy.hideCurrentRole): decline instead of presenting a past role as current.
       const currentRoleHidden = portfolio.privacy?.hideCurrentRole !== false;
       if (currentRoleHidden && /\b(current(ly)?\s+(role|job|position|title|employer|company|work|working|employed|doing)|present\s+(role|job|position|employer|company)|where\s+(does|is|do)\s+(she|subha|you)\s+(currently\s+)?(work|working|employed)|who\s+(does|is)\s+(she|subha)\s+(currently\s+)?(work|working)\s+for|(is|does)\s+(she|subha)\s+(currently\s+|still\s+)?(employed|working|work)|work(s|ing)?\s+(now|right now|today|at the moment|these days)|what\s+(does|is)\s+(she|subha)\s+(do|doing)\s+(now|right now|today|these days|at the moment)|latest\s+(role|job|position|employer)|most recent\s+(role|job|position|employer))\b/i.test(question)) {
         return {

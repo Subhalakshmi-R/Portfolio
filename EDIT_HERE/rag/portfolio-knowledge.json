@@ -1,7 +1,7 @@
 {
   "version": "2026-12-02.1",
   "owner": "Subhalakshmi Ramasundaram",
-  "generatedAt": "2026-12-11T01:39:46.319Z",
+  "generatedAt": "2026-12-11T01:43:18.827Z",
   "privacy": {
     "currentRoleHidden": true,
     "hiddenRoleAnswer": "Subha's current role isn't shared on this portfolio just yet, so I'll keep that one under wraps. 🌿 I'd be happy to walk you through her earlier experience, her projects, or how her skills fit the role you're hiring for!"
@@ -484,7 +484,7 @@
     {
       "id": "faq-what-ai-experience-does-subha-have",
       "title": "What AI experience does Subha have?",
-      "content": "What AI experience does Subha have?\nHer clearest AI work is this portfolio itself. Subha designed and built Tyla, the assistant answering this question, as a working retrieval-augmented generation (RAG) system. Her portfolio content is split into about 50 focused knowledge chunks. For each question, a serverless function ranks those chunks and sends only the top few to Google Gemini as evidence. The model returns structured JSON, and the server checks its cited sources before turning them into trusted links. She also wrote the guardrails that keep answers grounded, the prompt-injection defenses, a privacy rule, a model fallback, rate limiting, and offline tests with a mocked model. It's end-to-end AI engineering, from data preparation and retrieval to prompt design, LLM API integration, and safe deployment.",
+      "content": "What AI experience does Subha have?\nHer recent AI work is this portfolio itself. Subha designed and built Tyla, the assistant answering this question, as a working retrieval-augmented generation (RAG) system. Her portfolio content is split into about 50 focused knowledge chunks. For each question, a serverless function ranks those chunks and sends only the top few to Google Gemini as evidence. The model returns structured JSON, and the server checks its cited sources before turning them into trusted links. She also wrote the guardrails that keep answers grounded, the prompt-injection defenses, a privacy rule, a model fallback, rate limiting, and offline tests with a mocked model. It's end-to-end AI engineering, from data preparation and retrieval to prompt design, LLM API integration, and safe deployment.",
       "url": "index.html#home",
       "metadata": {
         "section": "assistant",

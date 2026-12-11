@@ -1,6 +1,3 @@
-// Shows the current role kept in EDIT_HERE/private/current-role.js, but only when
-// privacy.hideCurrentRole is false in EDIT_HERE/portfolio-data.js. Must load right
-// after portfolio-data.js and before render.js.
 (function (root, factory) {
   var api = factory();
   if (typeof module === "object" && module.exports) {

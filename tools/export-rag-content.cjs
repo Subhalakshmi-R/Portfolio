@@ -2,7 +2,6 @@ const fs = require("fs");
 const path = require("path");
 const portfolio = require(path.join(__dirname, "..", "EDIT_HERE", "portfolio-data.js"));
 
-// Private current role: applied, deployed, and given to Tyla only when privacy.hideCurrentRole is false.
 const rootDir = path.join(__dirname, "..");
 const privateDir = path.join(rootDir, "EDIT_HERE", "private");
 const revealCurrentRole = portfolio.privacy?.hideCurrentRole === false;
@@ -12,7 +11,6 @@ if (revealCurrentRole) {
   require(path.join(rootDir, "assets", "js", "current-role.js")).apply(portfolio, require(rolePath));
 }
 
-// Keep the private folder out of deploys and git while hidden; let it through once revealed.
 const PRIVATE_IGNORE = "EDIT_HERE/private/";
 const PRIVATE_IGNORE_NOTE = "# Private content that is not public yet (managed by tools/export-rag-content.cjs)";
 for (const file of [".vercelignore", ".gitignore"]) {
@@ -20,7 +18,7 @@ for (const file of [".vercelignore", ".gitignore"]) {
   const lines = fs.existsSync(target) ? fs.readFileSync(target, "utf8").split(/\r?\n/) : [];
   const kept = lines.filter((line) => line.trim() !== PRIVATE_IGNORE && line.trim() !== PRIVATE_IGNORE_NOTE);
   while (kept.length && kept[kept.length - 1] === "") kept.pop();
-  if (!revealCurrentRole) kept.push("", PRIVATE_IGNORE_NOTE, PRIVATE_IGNORE);
+  if (!revealCurrentRole) kept.push("", PRIVATE_IGNORE);
   fs.writeFileSync(target, kept.join("\n") + "\n");
 }
 
@@ -140,7 +138,6 @@ if (fs.existsSync(approvedFaqPath)) {
   const faqContent = fs.readFileSync(approvedFaqPath, "utf8");
   const faqSectionsOf = (content) => [...content.matchAll(/^##\s+(.+?)\s*\n([\s\S]*?)(?=^##\s+|\s*$)/gm)]
     .map((match) => [match[1].trim(), match[2].trim()]);
-  // Private FAQ entries replace public ones with the same heading, and add any new ones.
   const merged = new Map(faqSectionsOf(faqContent));
   const privateFaqPath = path.join(privateDir, "current-role-faq.md");
   if (revealCurrentRole && fs.existsSync(privateFaqPath)) {
@@ -166,7 +163,6 @@ const output = {
   version: portfolio.config.contentVersion,
   owner: portfolio.config.name,
   generatedAt: new Date().toISOString(),
-  // Tells api/tyla.mjs to decline current-role questions instead of answering from older roles.
   privacy: revealCurrentRole
     ? { currentRoleHidden: false }
     : { currentRoleHidden: true, hiddenRoleAnswer: portfolio.privacy?.hiddenRoleAnswer || "Subha's current role isn't shared on this portfolio yet." },

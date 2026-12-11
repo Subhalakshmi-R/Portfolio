@@ -5,9 +5,6 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   return {
 
-  // Hide flag for your current role (details live in EDIT_HERE/private/current-role.js).
-  // To show it: set hideCurrentRole to false, run node tools/export-rag-content.cjs, then commit, push and redeploy.
-  // While hidden, Tyla answers any question about her current role or employer with hiddenRoleAnswer.
   privacy: {
     hideCurrentRole: true,
     hiddenRoleAnswer: "Subha's current role isn't shared on this portfolio just yet, so I'll keep that one under wraps. 🌿 I'd be happy to walk you through her earlier experience, her projects, or how her skills fit the role you're hiring for!"

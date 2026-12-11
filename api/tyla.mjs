@@ -6,8 +6,6 @@ const knowledge = require("../EDIT_HERE/rag/portfolio-knowledge.json");
 // Derived from the knowledge file so no company name is hard-coded here: the first experience
 // document is the current (most recent) role.
 const EXPERIENCE_DOCS = (knowledge.documents || []).filter((document) => document.metadata?.section === "experience" && document.metadata?.company);
-// When privacy.hideCurrentRole is true the current role is not in the knowledge file, so the first
-// experience document is a past role: never treat it as current, and decline current-role questions.
 const CURRENT_ROLE_HIDDEN = knowledge.privacy?.currentRoleHidden === true;
 const HIDDEN_ROLE_ANSWER = String(knowledge.privacy?.hiddenRoleAnswer || "Subha's current role isn't shared on this portfolio yet.");
 const CURRENT_ROLE_ID = CURRENT_ROLE_HIDDEN ? "" : EXPERIENCE_DOCS[0]?.id || "";
@@ -526,7 +524,6 @@ export async function handleTyla(event) {
     return response(400, { error: `Question must be between 1 and ${MAX_QUESTION_LENGTH} characters.` });
   }
 
-  // Answered here, without the model, so the hidden current role can never leak or be guessed.
   if (CURRENT_ROLE_HIDDEN && CURRENT_ROLE_QUESTION.test(normalize(question))) {
     const note = quotaNote(rate.remaining);
     return response(200, {

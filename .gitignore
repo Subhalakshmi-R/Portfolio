@@ -8,5 +8,4 @@
 Thumbs.db
 desktop.ini
 
-# Private content that is not public yet (managed by tools/export-rag-content.cjs)
 EDIT_HERE/private/
