@@ -699,6 +699,17 @@
       return approved.includes(url) || new URL(url).origin === window.location.origin ? url : "";
     }
 
+    // Questions about how this portfolio is built or about Subha's AI work end with a link to the source code.
+    const SOURCE_REPO_QUESTION = /\b(this|the|your|her)\s+(portfolio|site|website)\b.*\b(built|made|structured?|works?|stack|code|source|tech|technology|architecture)\b|\bhow\s+(is|was|did|does)\b.*\b(portfolio|site|website|tyla)\b.*\b(built|made|structured?|work|works|created)\b|\b(tech\s*stack|built with|architecture|source code|repo|repository|codebase)\b|\btyla\b.*\b(built|made|rag|model|llm|gemini|retrieval|api|works?)\b|\b(rag|llm|gemini|retrieval|generative ai|gen ai|ai project|ai projects|ai experience|ai work|ai background|ai skills)\b|\b(experience|background|worked)\b.*\b(ai|artificial intelligence)\b/i;
+
+    function withSourceRepo(question, response) {
+      const repo = portfolio.config?.sourceRepo;
+      if (!repo || !response || response.emotion === "blushing" || !SOURCE_REPO_QUESTION.test(question)) return response;
+      const links = Array.isArray(response.links) ? response.links : [];
+      if (links.some((item) => (item?.url || item?.href || item) === repo)) return response;
+      return { ...response, links: [...links, { label: "View the code on GitHub", url: repo }] };
+    }
+
     async function askRag(question, history) {
       const matchQuestion = expandSubhaAlias(question);
       const smallTalkResponse = smallTalk(matchQuestion);
@@ -748,7 +759,7 @@
       panel.setAttribute("aria-busy", "true");
       const thinking = addMessage("assistant", { answer: "Thinking…" });
       try {
-        const response = await askRag(question, priorHistory);
+        const response = withSourceRepo(question, await askRag(question, priorHistory));
         thinking.remove();
         addMessage("assistant", response);
         conversationHistory = [...conversationHistory, { role: "user", content: question }, { role: "assistant", content: response.answer || "" }].slice(-6);

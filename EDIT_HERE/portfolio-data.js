@@ -16,6 +16,7 @@
   config: {
     name: "Subhalakshmi Ramasundaram",
     githubUser: "Subhalakshmi-R",
+    sourceRepo: "https://github.com/Subhalakshmi-R/Portfolio", // Tyla links this after answers about the portfolio build or AI work
     resume: "EDIT_HERE/resume.pdf",
     resumeReady: false,
     contentVersion: "2026-12-02.1",
@@ -183,7 +184,7 @@
     },
     quickPrompts: [
       "What did Subha do at Mondre Energy?",
-      "Which projects best match a business systems analyst role?",
+      "What AI experience does Subha have?",
       "Why should a recruiter interview Subha?",
       "Which projects best match a data analyst role?"
     ]
